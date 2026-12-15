@@ -149,10 +149,6 @@
         🌿 HHC: 03:00
       </div>
 
-      <div id="hudLauraTimer" class="hidden text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-pink-950/95 border border-pink-400/70 text-pink-200">
-        🤢 Laura odpadla po Save: 03:00
-      </div>
-
       <div id="hudCsStreamTimer" class="hidden text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-cyan-950/95 border border-cyan-400/70 text-cyan-200 animate-pulse">
         🎮 CS Stream: 03:00 (0/100)
       </div>
@@ -283,111 +279,6 @@
       <p id="pexesoStatusText" class="text-xs text-slate-300 mt-3">
         Klikni na dve kartičky a spáruj ich.
       </p>
-    </div>
-  </div>
-
-  <!-- Čítačka knihy o látke Plastik z knižnice (otvára sa aj z inventára) -->
-  <div id="plastikBookModal" class="hidden fixed inset-0 z-40 bg-black/90 flex items-center justify-center p-3 sm:p-4">
-    <div class="bg-black border-2 border-cyan-500/80 rounded-3xl w-full max-w-2xl p-4 sm:p-5 shadow-2xl">
-      <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-3">
-        <div class="flex items-center gap-2.5">
-          <span class="text-2xl">📘</span>
-          <div>
-            <h2 class="font-extrabold text-base text-cyan-300">Kniha z Knižnice Sučany: Tajomstvo látky „Plastik“</h2>
-            <p class="text-xs text-slate-400">Pozorne si prečítaj všetky fakty — OlkoBolko ťa z nich vyskúša v 12-otázkovom kvíze!</p>
-          </div>
-        </div>
-        <button id="btnClosePlastikBook" class="px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 text-xs font-bold">Zavrieť</button>
-      </div>
-
-      <div class="bg-zinc-950 border border-slate-800 rounded-2xl p-4 text-xs sm:text-sm text-slate-200 leading-relaxed max-h-80 overflow-y-auto space-y-2.5">
-        <p><strong class="text-cyan-300">1. Pôvod a objav:</strong> Látku <strong>Plastik</strong> po prvýkrát syntetizoval fiktívny alchymista <strong>Dr. Emil Šušťák</strong> v roku <strong>1987</strong> v podzemnom laboratóriu pri rieke <strong>Váh</strong> v Sučanoch.</p>
-        <p><strong class="text-cyan-300">2. Základné suroviny:</strong> Čistý Plastik vzniká spojením troch hlavných zložiek: <strong>drveného kremičitého prachu</strong>, <strong>živice zo starého smreka</strong> a <strong>destilovanej dažďovej vody</strong>.</p>
-        <p><strong class="text-cyan-300">3. Farba a vôňa:</strong> V surovom stave má Plastik <strong>tyrkysovo-modrú farbu</strong>, pri zahriatí však zmení odtieň na <strong>jantarovo-zlatý</strong> a vonia po <strong>spálených mandliach a ihličí</strong>.</p>
-        <p><strong class="text-cyan-300">4. Presná teplota varu:</strong> Zmes sa musí zahrievať presne na <strong>142 °C</strong> po dobu <strong>18 minút</strong>. Ak teplota prekročí 160 °C, látka stvrdne na nepoužiteľný sivý kameň.</p>
-        <p><strong class="text-cyan-300">5. Katalyzátor a nádoba:</strong> Na urýchlenie reakcie sa pridávajú <strong>tri kvapky extraktu z borievky</strong> a celá reakcia smie prebiehať výhradne v <strong>medenej nádobe</strong>, pretože sklo by prasklo.</p>
-        <p><strong class="text-cyan-300">6. Skladovanie a účinok:</strong> Hotový Plastik sa uchováva v <strong>tmavom chlade pri 4 °C</strong>, vydrží presne <strong>72 hodín</strong> a na dotyk je <strong>pružný ako guma, no ľahší ako korok</strong>.</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- Kvíz u OlkoBolka (12 otázok o látke Plastik) -->
-  <div id="olkoQuizModal" class="hidden fixed inset-0 z-40 bg-black/90 flex items-center justify-center p-3 sm:p-4">
-    <div class="bg-black border-2 border-cyan-500/80 rounded-3xl w-full max-w-xl p-4 sm:p-5 shadow-2xl">
-      <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-3">
-        <div class="flex items-center gap-2.5">
-          <span class="text-2xl">🧪</span>
-          <div>
-            <h2 class="font-extrabold text-base text-cyan-300">Skúška u OlkoBolka — Kvíz o látke Plastik</h2>
-            <p class="text-xs text-slate-400">Zodpovedaj správne všetkých 12 otázok podľa textu z knižnice!</p>
-          </div>
-        </div>
-        <div class="flex items-center gap-2">
-          <span id="olkoQuizProgressBadge" class="text-xs font-mono font-extrabold px-2.5 py-1 rounded-xl bg-cyan-950 border border-cyan-400/60 text-cyan-200">Otázka 1 / 12</span>
-          <button id="btnCloseOlkoQuiz" class="px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 text-xs font-bold">Zavrieť</button>
-        </div>
-      </div>
-
-      <div class="bg-zinc-950 border border-slate-800 rounded-2xl p-4 mb-3">
-        <p id="olkoQuizQuestionText" class="text-sm sm:text-base font-bold text-white leading-snug">Otázka...</p>
-      </div>
-
-      <div id="olkoQuizOptions" class="flex flex-col gap-2"></div>
-
-      <p id="olkoQuizStatusText" class="text-xs text-slate-400 mt-3 text-center">
-        Vyber správnu odpoveď. Pri chybe ťa OlkoBolko pošle zopakovať si text!
-      </p>
-    </div>
-  </div>
-
-  <!-- Minihra: Kreslenie obrázka v R-Comp na USB kľúč pre Yebeqa -->
-  <div id="yebeqPaintModal" class="hidden fixed inset-0 z-40 bg-black/90 flex items-center justify-center p-3 sm:p-4">
-    <div class="bg-black border-2 border-pink-500/80 rounded-3xl w-full max-w-3xl p-4 sm:p-5 shadow-2xl">
-      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3 mb-3">
-        <div class="flex items-center gap-2.5">
-          <span class="text-2xl">🎨</span>
-          <div>
-            <h2 class="font-extrabold text-base text-pink-300">R-Comp Grafické Štúdio — Obrázok pre Yebeqa</h2>
-            <p class="text-xs text-slate-400">Nakresli obrázok pre Yebeqov home office a stiahni ho na USB kľúč!</p>
-          </div>
-        </div>
-        <button id="btnCloseYebeqPaint" class="px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 text-xs font-bold">Zavrieť</button>
-      </div>
-
-      <!-- Paleta farieb a nástroje -->
-      <div class="flex flex-wrap items-center justify-between gap-2 bg-zinc-950 border border-slate-800 rounded-2xl p-2.5 mb-3">
-        <div id="yebeqColorPalette" class="flex flex-wrap items-center gap-1.5">
-          <button type="button" data-color="#38bdf8" class="yebeq-color-btn w-7 h-7 rounded-lg border-2 border-white bg-sky-400" title="Modrá"></button>
-          <button type="button" data-color="#f43f5e" class="yebeq-color-btn w-7 h-7 rounded-lg border border-slate-600 bg-rose-500" title="Červená"></button>
-          <button type="button" data-color="#22c55e" class="yebeq-color-btn w-7 h-7 rounded-lg border border-slate-600 bg-emerald-500" title="Zelená"></button>
-          <button type="button" data-color="#facc15" class="yebeq-color-btn w-7 h-7 rounded-lg border border-slate-600 bg-yellow-400" title="Žltá"></button>
-          <button type="button" data-color="#a855f7" class="yebeq-color-btn w-7 h-7 rounded-lg border border-slate-600 bg-purple-500" title="Fialová"></button>
-          <button type="button" data-color="#fb923c" class="yebeq-color-btn w-7 h-7 rounded-lg border border-slate-600 bg-orange-400" title="Oranžová"></button>
-          <button type="button" data-color="#ffffff" class="yebeq-color-btn w-7 h-7 rounded-lg border border-slate-600 bg-white" title="Biela"></button>
-          <button type="button" data-color="#070b14" class="yebeq-color-btn px-2.5 h-7 rounded-lg border border-slate-600 bg-slate-900 text-[11px] font-bold text-slate-200" title="Guma">🧽 Guma</button>
-        </div>
-
-        <div class="flex items-center gap-1.5">
-          <button type="button" data-size="4" class="yebeq-size-btn px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-700 text-[11px] font-bold text-slate-200">Tenký</button>
-          <button type="button" data-size="9" class="yebeq-size-btn px-2.5 py-1 rounded-lg bg-pink-950 border border-pink-400 text-[11px] font-bold text-pink-200">Stredný</button>
-          <button type="button" data-size="18" class="yebeq-size-btn px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-700 text-[11px] font-bold text-slate-200">Hrubý</button>
-          <button type="button" id="btnClearYebeqCanvas" class="px-2.5 py-1 rounded-lg bg-rose-950/90 hover:bg-rose-900 border border-rose-500/60 text-[11px] font-bold text-rose-200">🗑️ Vyčistiť</button>
-        </div>
-      </div>
-
-      <!-- Veľké maliarske plátno -->
-      <div class="relative w-full h-80 sm:h-96 rounded-2xl bg-zinc-950 border border-slate-800 overflow-hidden mb-3">
-        <canvas id="yebeqPaintCanvas" width="680" height="400" class="w-full h-full cursor-crosshair touch-none"></canvas>
-      </div>
-
-      <div class="flex flex-col sm:flex-row items-center justify-between gap-2">
-        <p id="yebeqPaintStatusText" class="text-xs text-slate-300">
-          Nakresli obrázok ťahom myši alebo prsta a potom ho stiahni na USB kľúč.
-        </p>
-        <button id="btnSaveYebeqUsb" class="pixel-btn shrink-0 px-4 py-2.5 rounded-xl bg-pink-600 hover:bg-pink-500 text-white font-extrabold text-xs">
-          💾 Stiahnuť obrázok na USB kľúč
-        </button>
-      </div>
     </div>
   </div>
 
@@ -670,7 +561,7 @@
         <div class="flex items-center gap-2">
           <span class="text-2xl">🥊</span>
           <div>
-            <h2 class="font-extrabold text-base text-rose-400 uppercase tracking-wide">Pästný súboj — Izba 107 (Marcus)</h2>
+            <h2 class="font-extrabold text-base text-rose-400 uppercase tracking-wide">Pästný súboj — Izba Marcusa</h2>
             <p class="text-xs text-slate-400">Poraz pacienta Marcusa bez toho, aby si klesol na 0 HP!</p>
           </div>
         </div>
@@ -830,7 +721,7 @@
 
         const keys = [
           'grinder', 'marcus', 'stick', 'ttcko', 'allsam', 'alena', 'fero', 'laura', 'zuzka',
-          'obsluha', 'peso', 'mcdonald', 'knyhovnicka', 'ema', 'nina', 'vajda', 'sydney',
+          'obsluha', 'peso', 'knyhovnicka', 'ema', 'nina', 'vajda', 'sydney',
           'dutinky', 'mapek', 'litharass', 'olkobolko', 'makla', 'mijan', 'tooki', 'yebeq', 'czechiaa'
         ];
         const exts = ['png', 'jpg', 'jpeg', 'webp'];
@@ -914,38 +805,33 @@
         mapGrid[14][20] = T.DOOR;
         mapGrid[14][21] = T.DOOR;
 
-        // Horné izby (riadky 2..7, dvere v riadku 7):
-        // Kancelária Czechiaa (5..12), Ambulancia Allsam (12..18), Izba 100 Laura (18..23),
-        // Izba 101 WC (23..28), Izba 102 Dutinky (28..33), Izba 103 Mapek (33..39),
-        // Izba 104 Litharass (39..45), Izba 105 OlkoBolko (45..54)
+        // Horné izby (riadky 2..7, dvere v riadku 7)
         for (let c = 5; c <= 54; c++) mapGrid[7][c] = T.WALL_INT;
         for (const wc of [12, 18, 23, 28, 33, 39, 45]) {
           for (let r = 2; r <= 7; r++) mapGrid[r][wc] = T.WALL_INT;
         }
         mapGrid[7][8] = T.DOOR;  mapGrid[4][7] = T.DESK; mapGrid[4][8] = T.DESK;
         mapGrid[7][15] = T.DOOR; mapGrid[4][14] = T.DESK; mapGrid[4][15] = T.DESK;
-        mapGrid[7][20] = T.DOOR; mapGrid[4][21] = T.BED; // Izba 100
-        mapGrid[7][25] = T.DOOR; mapGrid[3][24] = T.TOILET; mapGrid[3][26] = T.TOILET; mapGrid[3][27] = T.SINK; // Izba 101 (WC)
-        mapGrid[7][30] = T.DOOR; mapGrid[4][29] = T.BED; // Izba 102
-        mapGrid[7][36] = T.DOOR; mapGrid[4][35] = T.BED; // Izba 103
-        mapGrid[7][42] = T.DOOR; mapGrid[4][41] = T.BED; // Izba 104
-        mapGrid[7][49] = T.DOOR; mapGrid[4][52] = T.BED; // Izba 105
+        mapGrid[7][20] = T.DOOR; mapGrid[4][21] = T.BED;
+        mapGrid[7][25] = T.DOOR; mapGrid[3][24] = T.TOILET; mapGrid[3][26] = T.TOILET; mapGrid[3][27] = T.SINK;
+        mapGrid[7][30] = T.DOOR; mapGrid[4][29] = T.BED;
+        mapGrid[7][36] = T.DOOR; mapGrid[4][35] = T.BED;
+        mapGrid[7][42] = T.DOOR; mapGrid[4][41] = T.BED;
+        mapGrid[7][49] = T.DOOR; mapGrid[4][52] = T.BED;
 
-        // Spodné izby (riadky 10..14, dvere v riadku 10):
-        // Izba 106 Stick (5..12), Izba 107 Marcus (12..18), Izba 108 Makla (23..29),
-        // Izba 109 Peso (29..35), Izba 110 Mijan (35..41), Izba 111 Tooki (41..47), Izba 112 Yebeq (47..54)
+        // Spodné izby (riadky 10..14, dvere v riadku 10)
         for (let c = 5; c <= 18; c++) mapGrid[10][c] = T.WALL_INT;
         for (let c = 23; c <= 54; c++) mapGrid[10][c] = T.WALL_INT;
         for (const wc of [12, 18, 23, 29, 35, 41, 47]) {
           for (let r = 10; r <= 14; r++) mapGrid[r][wc] = T.WALL_INT;
         }
-        mapGrid[10][9] = T.DOOR;  mapGrid[12][7] = T.BED;  // Izba 106
-        mapGrid[10][15] = T.DOOR; mapGrid[12][16] = T.BED; // Izba 107
-        mapGrid[10][26] = T.DOOR; mapGrid[12][25] = T.BED; // Izba 108
-        mapGrid[10][32] = T.DOOR; mapGrid[12][31] = T.BED; // Izba 109
-        mapGrid[10][38] = T.DOOR; mapGrid[12][37] = T.BED; // Izba 110
-        mapGrid[10][44] = T.DOOR; mapGrid[12][43] = T.BED; // Izba 111
-        mapGrid[10][50] = T.DOOR; mapGrid[12][52] = T.BED; // Izba 112
+        mapGrid[10][9] = T.DOOR;  mapGrid[12][7] = T.BED;
+        mapGrid[10][15] = T.DOOR; mapGrid[12][16] = T.BED;
+        mapGrid[10][26] = T.DOOR; mapGrid[12][25] = T.BED;
+        mapGrid[10][32] = T.DOOR; mapGrid[12][31] = T.BED;
+        mapGrid[10][38] = T.DOOR; mapGrid[12][37] = T.BED;
+        mapGrid[10][44] = T.DOOR; mapGrid[12][43] = T.BED;
+        mapGrid[10][50] = T.DOOR; mapGrid[12][52] = T.BED;
 
         // Recepčný pult sestry Aleny posunutý o 3 bloky doľava
         mapGrid[8][17] = T.DESK;
@@ -1015,7 +901,7 @@
         mapGrid[26][57] = T.BENCH;
         mapGrid[28][57] = T.BENCH;
 
-        // Sučiansky les s detským ihriskom vpravo
+        // Sučiansky les s detským ihriskom
         for (let r = 6; r <= 12; r++) {
           for (let c = 62; c <= 69; c++) {
             mapGrid[r][c] = T.PLAYGROUND;
@@ -1036,21 +922,8 @@
           if (mapGrid[tr] && mapGrid[tr][tc] === T.GRASS) mapGrid[tr][tc] = T.TREE;
         }
 
-        // Hustý, no priechodný les na ľavej (západnej) strane mapy (stĺpce 0..4)
-        for (let r = 0; r < MAP_ROWS; r++) {
-          for (let c = 0; c <= 4; c++) {
-            if (mapGrid[r][c] !== T.GRASS) continue;
-            if (r >= 5 && r <= 8 && c >= 1 && c <= 3) continue;
-            if (r >= 18 && r <= 19 && c >= 2 && c <= 4) continue;
-            if (r >= 21 && r <= 22 && c >= 2 && c <= 4) continue;
-            if (c === 0 || (r % 2 === 1 && c % 2 === 1)) {
-              mapGrid[r][c] = T.TREE;
-            }
-          }
-        }
-
         const yardTrees = [
-          [16, 15], [16, 26], [16, 38],
+          [16, 4], [19, 4], [26, 4], [16, 15], [16, 26], [16, 38],
           [25, 61], [27, 64]
         ];
         for (const [tr, tc] of yardTrees) {
@@ -1067,7 +940,7 @@
         x: 21 * TILE_SIZE,
         y: 16.5 * TILE_SIZE,
         radius: 15,
-        speed: 525,
+        speed: 175,
         dir: 'down',
         isMoving: false,
         animTime: 0
@@ -1076,7 +949,7 @@
       const gameState = {
         hp: 100,
         maxHp: 100,
-        coins: 0,
+        coins: 10,
         decayTimer: 60,
         isDead: false,
         cured: false,
@@ -1084,11 +957,6 @@
         hasSteroids: false,
         hasDischargePaper: false,
         marcusDefeated: false,
-        czechiaaQuestStarted: false,
-        lauraGivenSavo: false,
-        lauraKnockoutTimer: 0,
-        lauraAwakeInForest: false,
-        lauraReturnedToRoom100: false,
         lauraCleaned: false,
         lauraSickCollapsed: false,
         stickQuestAccepted: false,
@@ -1134,7 +1002,6 @@
         emaNinaGivenLollipop: false,
         pexesoSolved: false,
         emaNinaFollowing: false,
-        tookiQuestStarted: false,
         copperCablesStolen: false,
         cablesStripped: false,
         tookiQuestDone: false,
@@ -1148,13 +1015,6 @@
         sydneyCageUnlocked: false,
         sydneyFollowing: false,
         sydneyRescuedToMapek: false,
-        olkoQuestStarted: false,
-        plastikBookRead: false,
-        olkoQuizPassed: false,
-        olkoQuestDone: false,
-        yebeqQuestStarted: false,
-        yebeqDrawingSavedOnUsb: false,
-        yebeqQuestDone: false,
         inventory: [
           {
             id: 'diagnosis',
@@ -1207,7 +1067,7 @@
           id: 'pacient_marcus',
           portraitKey: 'marcus',
           name: 'Pacient Marcus',
-          role: 'Izba 107',
+          role: 'Izba',
           x: 15.0 * TILE_SIZE,
           y: 12.2 * TILE_SIZE,
           coatColor: '#94a3b8',
@@ -1219,7 +1079,7 @@
           id: 'pacient_stick',
           portraitKey: 'stick',
           name: 'Pacient Stick',
-          role: 'Izba 106',
+          role: 'Izba',
           x: 9.5 * TILE_SIZE,
           y: 12.2 * TILE_SIZE,
           coatColor: '#bae6fd',
@@ -1231,9 +1091,9 @@
           id: 'pacientka_laura',
           portraitKey: 'laura',
           name: 'Laura',
-          role: 'Hustý les (utieka z Izby 100)',
-          x: 2.5 * TILE_SIZE,
-          y: 6.5 * TILE_SIZE,
+          role: 'Izba',
+          x: 20.5 * TILE_SIZE,
+          y: 4.8 * TILE_SIZE,
           coatColor: '#fbcfe8',
           hairColor: '#facc15',
           skinColor: '#fde68a',
@@ -1243,7 +1103,7 @@
           id: 'pacient_dutinky',
           portraitKey: 'dutinky',
           name: 'Dutinky',
-          role: 'Izba 102',
+          role: 'Izba',
           x: 30.5 * TILE_SIZE,
           y: 4.8 * TILE_SIZE,
           coatColor: '#c4b5fd',
@@ -1255,7 +1115,7 @@
           id: 'pacient_mapek',
           portraitKey: 'mapek',
           name: 'Mapek',
-          role: 'Izba 103',
+          role: 'Izba',
           x: 36.5 * TILE_SIZE,
           y: 4.8 * TILE_SIZE,
           coatColor: '#fde047',
@@ -1267,7 +1127,7 @@
           id: 'pacient_litharass',
           portraitKey: 'litharass',
           name: 'Litharass',
-          role: 'Izba 104',
+          role: 'Izba',
           x: 42.5 * TILE_SIZE,
           y: 4.8 * TILE_SIZE,
           coatColor: '#fdba74',
@@ -1279,7 +1139,7 @@
           id: 'pacient_olkobolko',
           portraitKey: 'olkobolko',
           name: 'OlkoBolko',
-          role: 'Izba 105',
+          role: 'Izba',
           x: 49.5 * TILE_SIZE,
           y: 4.8 * TILE_SIZE,
           coatColor: '#67e8f9',
@@ -1291,7 +1151,7 @@
           id: 'pacient_makla',
           portraitKey: 'makla',
           name: 'Makla',
-          role: 'Izba 108',
+          role: 'Izba',
           x: 26.5 * TILE_SIZE,
           y: 12.2 * TILE_SIZE,
           coatColor: '#fcd34d',
@@ -1303,7 +1163,7 @@
           id: 'pacient_peso',
           portraitKey: 'peso',
           name: 'Peso',
-          role: 'Izba 109',
+          role: 'Izba',
           x: 32.5 * TILE_SIZE,
           y: 12.2 * TILE_SIZE,
           coatColor: '#86efac',
@@ -1315,7 +1175,7 @@
           id: 'pacient_mijan',
           portraitKey: 'mijan',
           name: 'Mijan',
-          role: 'Izba 110',
+          role: 'Izba',
           x: 38.5 * TILE_SIZE,
           y: 12.2 * TILE_SIZE,
           coatColor: '#fca5a5',
@@ -1327,7 +1187,7 @@
           id: 'pacient_tooki',
           portraitKey: 'tooki',
           name: 'Tooki',
-          role: 'Izba 111',
+          role: 'Izba',
           x: 44.5 * TILE_SIZE,
           y: 12.2 * TILE_SIZE,
           coatColor: '#a5b4fc',
@@ -1351,7 +1211,7 @@
           id: 'pacient_yebeq',
           portraitKey: 'yebeq',
           name: 'Yebeq',
-          role: 'Izba 112',
+          role: 'Izba',
           x: 50.5 * TILE_SIZE,
           y: 12.2 * TILE_SIZE,
           coatColor: '#f9a8d4',
@@ -1409,7 +1269,7 @@
         },
         {
           id: 'obsluha_mcdonald',
-          portraitKey: 'mcdonald',
+          portraitKey: 'peso',
           name: 'Obsluha McDonald’s',
           role: 'McDonald’s Sučany',
           x: 28.0 * TILE_SIZE,
@@ -1585,9 +1445,6 @@
         closeStripCablesMinigame();
         closeCleanToiletMinigame();
         closeLockpickMinigame();
-        closePlastikBookModal();
-        closeOlkoQuizModal();
-        closeYebeqPaintModal();
         document.getElementById('maklaSlotModal').classList.add('hidden');
         document.getElementById('combatModal').classList.add('hidden');
         document.getElementById('endGameIcon').textContent = icon;
@@ -1600,7 +1457,7 @@
         return Boolean(
           gameState.hasSteroids &&
           gameState.marcusDefeated &&
-          gameState.lauraReturnedToRoom100 &&
+          gameState.lauraCleaned &&
           gameState.stickQuestDone &&
           gameState.ttckoQuestDone &&
           gameState.maklaGone &&
@@ -1608,9 +1465,7 @@
           gameState.pesoQuestDone &&
           gameState.tookiQuestDone &&
           gameState.mijanQuestDone &&
-          gameState.sydneyRescuedToMapek &&
-          gameState.olkoQuestDone &&
-          gameState.yebeqQuestDone
+          gameState.sydneyRescuedToMapek
         );
       }
 
@@ -1619,225 +1474,6 @@
         gameState.vodkaWanderVx = Math.cos(ang);
         gameState.vodkaWanderVy = Math.sin(ang);
         gameState.vodkaWanderTimer = 0.45 + Math.random() * 0.65;
-      }
-
-      // =========================================================================
-      // 6E. KNIHA V KNIŽNICI A 12-OTÁZKOVÝ KVÍZ U OLKOBOLKA (LÁTKA PLASTIK)
-      // =========================================================================
-      const OLKO_QUIZ_QUESTIONS = [
-        {
-          q: '1. Kto po prvýkrát syntetizoval vymyslenú látku Plastik?',
-          options: ['Dr. Emil Šušťák', 'Doktor Allsam', 'Riaditeľ Czechiaa', 'Profesor Kováč'],
-          answer: 0
-        },
-        {
-          q: '2. V ktorom roku bola látka Plastik po prvýkrát syntetizovaná?',
-          options: ['1975', '1987', '1999', '2004'],
-          answer: 1
-        },
-        {
-          q: '3. Pri ktorej rieke v Sučanoch sa nachádzalo podzemné laboratórium?',
-          options: ['Pri Dunaji', 'Pri Hrone', 'Pri rieke Váh', 'Pri Nitre'],
-          answer: 2
-        },
-        {
-          q: '4. Ktoré tri hlavné suroviny tvoria základ čistého Plastiku?',
-          options: [
-            'Múka, soľ a minerálka',
-            'Drvený kremičitý prach, živica zo starého smreka a destilovaná dažďová voda',
-            'Medený drôt, asfalt a olej',
-            'Piešťanské bahno, ocot a piesok'
-          ],
-          answer: 1
-        },
-        {
-          q: '5. Akú farbu má látka Plastik v surovom stave pred zahriatím?',
-          options: ['Smaragdovo-zelenú', 'Karmínovo-červenú', 'Tyrkysovo-modrú', 'Čiernu ako uhoľ'],
-          answer: 2
-        },
-        {
-          q: '6. Na aký odtieň sa Plastik zmení po zahriatí?',
-          options: ['Na jantarovo-zlatý', 'Na snehobiely', 'Na fialový', 'Na priehľadný'],
-          answer: 0
-        },
-        {
-          q: '7. Po čom vonia zahriata látka Plastik?',
-          options: [
-            'Po čerstvej mäte a citróne',
-            'Po spálených mandliach a ihličí',
-            'Po benzíne a síre',
-            'Po vanilke a škorici'
-          ],
-          answer: 1
-        },
-        {
-          q: '8. Aká je presná teplota varu potrebná na prípravu Plastiku?',
-          options: ['95 °C', '118 °C', '142 °C', '210 °C'],
-          answer: 2
-        },
-        {
-          q: '9. Koľko minút sa musí zmes zahrievať pri správnej teplote?',
-          options: ['5 minút', '12 minút', '18 minút', '45 minút'],
-          answer: 2
-        },
-        {
-          q: '10. Čo sa pridáva ako katalyzátor na urýchlenie reakcie?',
-          options: [
-            'Tri kvapky extraktu z borievky',
-            'Štipka jedlej sódy',
-            'Lyžička medu',
-            'Kvapka sava'
-          ],
-          answer: 0
-        },
-        {
-          q: '11. V akej nádobe smie výhradne prebiehať reakcia výroby Plastiku?',
-          options: ['V sklenenej banke', 'V plastovom vedre', 'V medenej nádobe', 'V hlinenom hrnci'],
-          answer: 2
-        },
-        {
-          q: '12. Ako dlho vydrží hotový Plastik pri skladovaní v tmavom chlade pri 4 °C?',
-          options: ['12 hodín', '24 hodín', '72 hodín', '30 dní'],
-          answer: 2
-        }
-      ];
-
-      const olkoQuizState = {
-        active: false,
-        currentIndex: 0
-      };
-
-      function openPlastikBookModal() {
-        document.getElementById('plastikBookModal').classList.remove('hidden');
-      }
-
-      function closePlastikBookModal() {
-        document.getElementById('plastikBookModal').classList.add('hidden');
-      }
-
-      function openOlkoQuizModal() {
-        olkoQuizState.active = true;
-        olkoQuizState.currentIndex = 0;
-        document.getElementById('olkoQuizStatusText').textContent = 'Vyber správnu odpoveď podľa knihy z Knižnice Sučany.';
-        renderOlkoQuizQuestion();
-        document.getElementById('olkoQuizModal').classList.remove('hidden');
-      }
-
-      function closeOlkoQuizModal() {
-        olkoQuizState.active = false;
-        document.getElementById('olkoQuizModal').classList.add('hidden');
-      }
-
-      function renderOlkoQuizQuestion() {
-        const total = OLKO_QUIZ_QUESTIONS.length;
-        const idx = olkoQuizState.currentIndex;
-        const item = OLKO_QUIZ_QUESTIONS[idx];
-        document.getElementById('olkoQuizProgressBadge').textContent = `Otázka ${idx + 1} / ${total}`;
-        document.getElementById('olkoQuizQuestionText').textContent = item.q;
-
-        const box = document.getElementById('olkoQuizOptions');
-        box.innerHTML = '';
-
-        item.options.forEach((optText, optIdx) => {
-          const btn = document.createElement('button');
-          btn.className = 'pixel-btn w-full text-left px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-cyan-400 text-xs sm:text-sm font-bold text-slate-100 flex items-center gap-2.5';
-          btn.innerHTML = `<span class="text-cyan-400 font-mono">${String.fromCharCode(65 + optIdx)})</span><span>${optText}</span>`;
-          btn.onclick = () => handleOlkoQuizAnswer(optIdx);
-          box.appendChild(btn);
-        });
-      }
-
-      function handleOlkoQuizAnswer(selectedIdx) {
-        if (!olkoQuizState.active) return;
-        const currentQ = OLKO_QUIZ_QUESTIONS[olkoQuizState.currentIndex];
-        if (selectedIdx === currentQ.answer) {
-          AudioSys.coin();
-          olkoQuizState.currentIndex += 1;
-          if (olkoQuizState.currentIndex >= OLKO_QUIZ_QUESTIONS.length) {
-            gameState.olkoQuizPassed = true;
-            gameState.olkoQuestDone = true;
-            gameState.coins += 7;
-            if (!hasItem('plastik_secret_recipe')) {
-              addItemToInventory({
-                id: 'plastik_secret_recipe',
-                name: 'Tajný recept na Plastik',
-                icon: '🧪',
-                desc: 'Originálny tajný recept od OlkoBolka na výrobu vymyslenej látky Plastik (142 °C, medená nádoba, 3 kvapky borievky).',
-                usable: false
-              });
-            }
-            AudioSys.heal();
-            updateHUD();
-            closeOlkoQuizModal();
-            openDialog({
-              portraitKey: 'olkobolko',
-              speaker: 'OlkoBolko',
-              role: 'Izba 105',
-              text: 'Bravó, Grindererr! Zvládol si všetkých 12 otázok bez jedinej chyby! Tu máš sľúbený tajný recept na výrobu látky Plastik (+7 korún).',
-              choices: [{ label: '🧪 Prevziať tajný recept na Plastik (Úloha splnená)', action: closeDialog }]
-            });
-            showToast('🧪 Úloha OlkoBolka je splnená! Získal si tajný recept na Plastik (+7 korún).', 'success');
-          } else {
-            document.getElementById('olkoQuizStatusText').textContent = '✅ Správne! Pokračujeme na ďalšiu otázku...';
-            renderOlkoQuizQuestion();
-          }
-        } else {
-          AudioSys.hurt();
-          closeOlkoQuizModal();
-          showToast('❌ Nesprávna odpoveď! Prečítaj si knihu o látke Plastik v inventári [I] a skús kvíz znova.', 'danger');
-        }
-      }
-
-      // =========================================================================
-      // 6F. MINIHRA: KRESLENIE OBRÁZKA V R-COMP NA USB KĽÚČ PRE YEBEQA
-      // =========================================================================
-      const yebeqPaintState = {
-        active: false,
-        drawing: false,
-        color: '#38bdf8',
-        brushSize: 9,
-        strokesCount: 0,
-        lastX: 0,
-        lastY: 0
-      };
-
-      function clearYebeqPaintCanvas() {
-        const pCanvas = document.getElementById('yebeqPaintCanvas');
-        if (!pCanvas) return;
-        const pCtx = pCanvas.getContext('2d');
-        pCtx.fillStyle = '#070b14';
-        pCtx.fillRect(0, 0, pCanvas.width, pCanvas.height);
-
-        pCtx.strokeStyle = 'rgba(148, 163, 184, 0.08)';
-        pCtx.lineWidth = 1;
-        for (let gx = 0; gx < pCanvas.width; gx += 40) {
-          pCtx.beginPath();
-          pCtx.moveTo(gx, 0);
-          pCtx.lineTo(gx, pCanvas.height);
-          pCtx.stroke();
-        }
-        for (let gy = 0; gy < pCanvas.height; gy += 40) {
-          pCtx.beginPath();
-          pCtx.moveTo(0, gy);
-          pCtx.lineTo(pCanvas.width, gy);
-          pCtx.stroke();
-        }
-        yebeqPaintState.strokesCount = 0;
-      }
-
-      function openYebeqPaintModal() {
-        yebeqPaintState.active = true;
-        yebeqPaintState.drawing = false;
-        clearYebeqPaintCanvas();
-        document.getElementById('yebeqPaintStatusText').textContent =
-          'Nakresli obrázok pre Yebeqa na plátno a klikni na „Stiahnuť obrázok na USB kľúč“.';
-        document.getElementById('yebeqPaintModal').classList.remove('hidden');
-      }
-
-      function closeYebeqPaintModal() {
-        yebeqPaintState.active = false;
-        yebeqPaintState.drawing = false;
-        document.getElementById('yebeqPaintModal').classList.add('hidden');
       }
 
       // =========================================================================
@@ -1926,7 +1562,7 @@
               updateHUD();
               setTimeout(() => {
                 closePexesoMinigame();
-                showToast('🍭 Ema a Nina sa pridali ku Grinderovi! Odveď ich za Pesom do Izby 109.', 'success');
+                showToast('🍭 Ema a Nina sa pridali ku Grinderovi! Odveď ich za Pesom do jeho izby.', 'success');
               }, 700);
             }
           } else {
@@ -1964,6 +1600,7 @@
         scCtx.fillStyle = '#070b14';
         scCtx.fillRect(0, 0, W, H);
 
+        // Základný medený vodič cez stred
         const wireY = H / 2;
         scCtx.strokeStyle = '#f97316';
         scCtx.lineWidth = 8;
@@ -2063,6 +1700,7 @@
         ctCtx.fillStyle = '#0f172a';
         ctCtx.fillRect(0, 0, W, H);
 
+        // Dve záchodové misy v pozadí
         for (const tx of [150, 390]) {
           ctCtx.fillStyle = '#cbd5e1';
           ctCtx.fillRect(tx - 24, 34, 48, 22);
@@ -2147,6 +1785,7 @@
         lpCtx.fillStyle = '#070b14';
         lpCtx.fillRect(0, 0, W, H);
 
+        // Telo zámku klietky
         lpCtx.fillStyle = '#1e293b';
         lpCtx.strokeStyle = '#94a3b8';
         lpCtx.lineWidth = 2;
@@ -2156,15 +1795,18 @@
         lpCtx.stroke();
 
         for (const pin of lockpickState.pins) {
+          // Kanál stavítka
           lpCtx.fillStyle = '#09090b';
           lpCtx.fillRect(pin.x - 16, 44, 32, 148);
 
+          // Zlatá cieľová zóna
           lpCtx.fillStyle = pin.unlocked ? 'rgba(74, 222, 128, 0.35)' : 'rgba(250, 204, 21, 0.28)';
           lpCtx.fillRect(pin.x - 15, pin.targetY - 14, 30, 28);
           lpCtx.strokeStyle = pin.unlocked ? '#4ade80' : '#facc15';
           lpCtx.lineWidth = 1.5;
           lpCtx.strokeRect(pin.x - 15, pin.targetY - 14, 30, 28);
 
+          // Pohyblivý jazdec stavítka
           lpCtx.fillStyle = pin.unlocked ? '#22c55e' : '#f43f5e';
           lpCtx.strokeStyle = '#ffffff';
           lpCtx.lineWidth = 1.5;
@@ -2496,14 +2138,6 @@
           hhcEl.classList.add('hidden');
         }
 
-        const lauraEl = document.getElementById('hudLauraTimer');
-        if (gameState.lauraKnockoutTimer > 0 && !gameState.lauraReturnedToRoom100) {
-          lauraEl.classList.remove('hidden');
-          lauraEl.textContent = `🤢 Laura odpadla po Save: ${formatSeconds(gameState.lauraKnockoutTimer)}`;
-        } else {
-          lauraEl.classList.add('hidden');
-        }
-
         const csStreamEl = document.getElementById('hudCsStreamTimer');
         if (gameState.csStreamActive && !gameState.csQuestDone) {
           csStreamEl.classList.remove('hidden');
@@ -2522,7 +2156,7 @@
         let steps = 0;
         if (gameState.hasSteroids) steps++;
         if (gameState.marcusDefeated) steps++;
-        if (gameState.lauraReturnedToRoom100) steps++;
+        if (gameState.lauraCleaned) steps++;
         if (gameState.stickQuestDone) steps++;
         if (gameState.ttckoQuestDone) steps++;
         if (gameState.maklaGone) steps++;
@@ -2531,10 +2165,8 @@
         if (gameState.tookiQuestDone) steps++;
         if (gameState.mijanQuestDone) steps++;
         if (gameState.sydneyRescuedToMapek) steps++;
-        if (gameState.olkoQuestDone) steps++;
-        if (gameState.yebeqQuestDone) steps++;
         if (gameState.cured) steps++;
-        const progressPct = Math.round((steps / 14) * 100);
+        const progressPct = Math.round((steps / 12) * 100);
         document.getElementById('questProgressBar').style.width = `${progressPct}%`;
         document.getElementById('questProgressText').textContent = `${progressPct}%`;
 
@@ -2544,19 +2176,19 @@
         if (row >= 2 && row <= 14 && col >= 5 && col <= 54) {
           if (row <= 7 && col <= 12) loc = 'Kancelária riaditeľa Czechiaa';
           else if (row <= 7 && col >= 13 && col <= 18) loc = 'Ambulancia Doktora Allsama';
-          else if (row <= 7 && col >= 19 && col <= 22) loc = gameState.lauraReturnedToRoom100 ? 'Izba 100 — Laura' : 'Izba 100 (prázdna)';
-          else if (row <= 7 && col >= 23 && col <= 28) loc = 'Izba 101 — 🚻 Toaleta (WC)';
-          else if (row <= 7 && col >= 28 && col <= 33) loc = 'Izba 102 — Dutinky';
-          else if (row <= 7 && col >= 33 && col <= 39) loc = 'Izba 103 — Mapek';
-          else if (row <= 7 && col >= 39 && col <= 45) loc = 'Izba 104 — Litharass';
-          else if (row <= 7 && col >= 45) loc = 'Izba 105 — OlkoBolko';
-          else if (row >= 10 && col <= 12) loc = 'Izba 106 — Stick';
-          else if (row >= 10 && col >= 13 && col <= 18) loc = 'Izba 107 — Marcus';
-          else if (row >= 10 && col >= 23 && col <= 29) loc = 'Izba 108 — Makla';
-          else if (row >= 10 && col >= 29 && col <= 35) loc = 'Izba 109 — Peso';
-          else if (row >= 10 && col >= 35 && col <= 41) loc = 'Izba 110 — Mijan';
-          else if (row >= 10 && col >= 41 && col <= 47) loc = 'Izba 111 — Tooki';
-          else if (row >= 10 && col >= 47) loc = 'Izba 112 — Yebeq';
+          else if (row <= 7 && col >= 19 && col <= 22) loc = 'Izba — Laura';
+          else if (row <= 7 && col >= 23 && col <= 28) loc = '🚻 Toaleta (WC) — Psychiatria';
+          else if (row <= 7 && col >= 28 && col <= 33) loc = 'Izba — Dutinky';
+          else if (row <= 7 && col >= 33 && col <= 39) loc = 'Izba — Mapek';
+          else if (row <= 7 && col >= 39 && col <= 45) loc = 'Izba — Litharass';
+          else if (row <= 7 && col >= 45) loc = 'Izba — OlkoBolko';
+          else if (row >= 10 && col <= 12) loc = 'Izba — Stick';
+          else if (row >= 10 && col >= 13 && col <= 18) loc = 'Izba — Marcus';
+          else if (row >= 10 && col >= 23 && col <= 29) loc = 'Izba — Makla';
+          else if (row >= 10 && col >= 29 && col <= 35) loc = 'Izba — Peso';
+          else if (row >= 10 && col >= 35 && col <= 41) loc = 'Izba — Mijan';
+          else if (row >= 10 && col >= 41 && col <= 47) loc = 'Izba — Tooki';
+          else if (row >= 10 && col >= 47) loc = 'Izba — Yebeq';
           else loc = 'Hlavná chodba — Psychiatria Sučany';
         } else if (row >= 24 && row <= 29 && col >= 5 && col <= 12) {
           loc = 'Potraviny Štiavnička';
@@ -2570,8 +2202,6 @@
           loc = 'Krčma Sučany';
         } else if (row >= 24 && row <= 29 && col >= 50 && col <= 58) {
           loc = 'Posilovňa Sučany';
-        } else if (col <= 4) {
-          loc = gameState.lauraReturnedToRoom100 ? '🌲 Západný hustý les — Sučany' : '🌲 Západný hustý les — Sučany (Laura)';
         } else if (col >= 57 && row <= 20) {
           loc = '🌲 Sučiansky les — Detské ihrisko';
         } else if (col <= 13 && row >= 15 && row <= 19) {
@@ -3040,7 +2670,7 @@
             openDialog({
               portraitKey: npc.portraitKey,
               speaker: npc.name,
-              role: 'Pri Pesovi (Izba 109)',
+              role: 'Pri Pesovi',
               text: 'Sme už s Pesom v bezpečí a v poriadku, ďakujeme, Grindererr!',
               choices: [{ label: 'Super, len tak ďalej!', action: closeDialog }]
             });
@@ -3052,7 +2682,7 @@
               portraitKey: npc.portraitKey,
               speaker: npc.name,
               role: 'Detské ihrisko v lese',
-              text: 'Ahoj... sme tu úplne samy v lese. Nevieš o Pesovi? Možno ho najprv oslov v Izbe 109, aby ťa poslal.',
+              text: 'Ahoj... sme tu úplne samy v lese. Nevieš o Pesovi? Možno ho najprv oslov, aby ťa poslal.',
               choices: [{ label: 'Dobre, zájdem najprv za Pesom.', action: closeDialog }]
             });
             return;
@@ -3063,7 +2693,7 @@
               portraitKey: npc.portraitKey,
               speaker: npc.name,
               role: 'Ide s tebou za Pesom',
-              text: 'Poďme už za Pesom do Izby 109, už sa naňho tešíme!',
+              text: 'Poďme už za Pesom do jeho izby, už sa naňho tešíme!',
               choices: [{ label: 'Ideme!', action: closeDialog }]
             });
             return;
@@ -3141,7 +2771,7 @@
             openDialog({
               portraitKey: 'peso',
               speaker: 'Peso',
-              role: 'Izba 109 (S Emou a Ninou)',
+              role: 'Izba (S Emou a Ninou)',
               text: 'Ema aj Nina sú späť pri mne! Veľký rešpekt, Grindererr!',
               choices: [{ label: 'Rado sa stalo, Peso.', action: closeDialog }]
             });
@@ -3168,7 +2798,7 @@
             openDialog({
               portraitKey: 'peso',
               speaker: 'Peso',
-              role: 'Izba 109',
+              role: 'Izba',
               text: 'Ema a Nina sú konečne späť pri mne! Úloha je splnená — tu máš +6 korún odmenu, Grindererr!',
               choices: [{ label: '🎉 Paráda, úloha splnená!', action: closeDialog }]
             });
@@ -3179,7 +2809,7 @@
             openDialog({
               portraitKey: 'peso',
               speaker: 'Peso',
-              role: 'Izba 109',
+              role: 'Izba',
               text: 'Grindererr, prosím ťa — stratili sa mi frajerky Ema a Nina niekde v Sučanoch (sú na detskom ihrisku v Sučianskom lese). Nájdeš ich a privedieš ich sem za mnou?',
               choices: [
                 {
@@ -3197,7 +2827,7 @@
             openDialog({
               portraitKey: 'peso',
               speaker: 'Peso',
-              role: 'Izba 109',
+              role: 'Izba',
               text: 'Stále čakám na Emu a Ninu! Nájdeš ich na detskom ihrisku v lese vpravo od areálu.',
               choices: [{ label: 'Už idem po ne.', action: closeDialog }]
             });
@@ -3210,7 +2840,7 @@
             openDialog({
               portraitKey: 'tooki',
               speaker: 'Tooki',
-              role: 'Izba 111 (Obesený na kábloch)',
+              role: 'Obesený na kábloch',
               text: '... *hojdá sa na odblankovanom medenom kábli* ...',
               choices: [{ label: 'Odísť od Tookiho', action: closeDialog }]
             });
@@ -3221,7 +2851,7 @@
             openDialog({
               portraitKey: 'tooki',
               speaker: 'Tooki',
-              role: 'Izba 111',
+              role: 'Izba',
               text: 'Ďakujem ti veľmi pekne, Grindererr, že si priniesol tie odblankované medené káble... *zaviaže ich a obesí sa na kábloch* ...',
               choices: [
                 {
@@ -3246,7 +2876,7 @@
             openDialog({
               portraitKey: 'tooki',
               speaker: 'Tooki',
-              role: 'Izba 111',
+              role: 'Izba',
               text: 'Super, máš medené káble! Teraz choď za postavou Vajda — on ťa naučí, ako správne odblankovať káble.',
               choices: [{ label: 'Idem za Vajdom.', action: closeDialog }]
             });
@@ -3257,8 +2887,8 @@
           openDialog({
             portraitKey: 'tooki',
             speaker: 'Tooki',
-            role: 'Izba 111',
-            text: 'Grindererr, ukradni pre mňa medené káble, čo ležia na opačnej strane mapy v západnom lese! Keď ich budeš mať, choď za Vajdom, nech ťa naučí odblankovať káble, a potom ich dones mne.',
+            role: 'Izba',
+            text: 'Grindererr, ukradni pre mňa medené káble, čo ležia na opačnej strane mapy! Keď ich budeš mať, choď za Vajdom, nech ťa naučí odblankovať káble, a potom ich dones mne.',
             choices: [{ label: 'Dobre, zoženiem medené káble.', action: closeDialog }]
           });
           return;
@@ -3269,8 +2899,8 @@
             openDialog({
               portraitKey: 'mijan',
               speaker: 'Mijan',
-              role: 'Izba 110 (Činky v izbe)',
-              text: 'Činky z Gymu mám pekne u seba v Izbe 110 a záchody si už vyčistil — ďakujem, Grindererr!',
+              role: 'Izba (Činky v izbe)',
+              text: 'Činky z Gymu mám pekne u seba v izbe a záchody si už vyčistil — ďakujem, Grindererr!',
               choices: [{ label: 'Pohoda, Mijan.', action: closeDialog }]
             });
             return;
@@ -3280,8 +2910,8 @@
             openDialog({
               portraitKey: 'mijan',
               speaker: 'Mijan',
-              role: 'Izba 110',
-              text: 'Počúvaj Grindererr... ja som to už fakt nevydržal a kompletne som osral záchody v Izbe 101 (WC)! Prosím ťa, choď tam a vyčisti ich [E]!',
+              role: 'Izba',
+              text: 'Počúvaj Grindererr... ja som to už fakt nevydržal a kompletne som osral záchody na WC! Prosím ťa, choď tam a vyčisti ich [E]!',
               choices: [{ label: 'Už idem na záchody vyčistiť ten bordel...', action: closeDialog }]
             });
             return;
@@ -3291,8 +2921,8 @@
             openDialog({
               portraitKey: 'mijan',
               speaker: 'Mijan',
-              role: 'Izba 110',
-              text: 'Paráda, priniesol si tie činky z Gymu! Nechám si ich tu v Izbe 110... ale počúvaj, ja som to nevydržal a kompletne som osral záchody v Izbe 101! Vyčistíš ich prosím ťa?',
+              role: 'Izba',
+              text: 'Paráda, priniesol si tie činky z Gymu! Nechám si ich tu v izbe... ale počúvaj, ja som to nevydržal a kompletne som osral záchody! Vyčistíš ich prosím ťa?',
               choices: [
                 {
                   label: '📦 Položiť činky u Mijana a prijať čistenie záchodov',
@@ -3302,7 +2932,7 @@
                     gameState.mijanPoopedToilets = true;
                     AudioSys.coin();
                     updateHUD();
-                    showToast('💩 Mijan to nevydržal a kompletne osral záchody v Izbe 101! Choď na WC a stlač [E].', 'warn');
+                    showToast('💩 Mijan to nevydržal a kompletne osral záchody! Choď na WC a stlač [E] na čistenie.', 'warn');
                     closeDialog();
                   }
                 }
@@ -3315,8 +2945,8 @@
           openDialog({
             portraitKey: 'mijan',
             speaker: 'Mijan',
-            role: 'Izba 110',
-            text: 'Grindererr, skoč prosím do Gymu (Posilovne) a ukradni tam činky, čo ležia na zemi! Potom mi ich dones sem do Izby 110.',
+            role: 'Izba',
+            text: 'Grindererr, skoč prosím do Gymu (Posilovne) a ukradni tam činky, čo ležia na zemi! Potom mi ich dones sem do izby.',
             choices: [{ label: 'Dobre, idem ukradnúť činky do Gymu.', action: closeDialog }]
           });
           return;
@@ -3327,8 +2957,8 @@
             openDialog({
               portraitKey: 'mapek',
               speaker: 'Mapek',
-              role: 'Izba 103 (So Sydney Sweeny)',
-              text: 'Sydney Sweeny je konečne v bezpečí tu na Izbe 103 so mnou! Obrovská vďaka, Grindererr!',
+              role: 'Izba (So Sydney Sweeny)',
+              text: 'Sydney Sweeny je konečne v bezpečí tu na izbe so mnou! Obrovská vďaka, Grindererr!',
               choices: [{ label: 'Nech sa vám darí!', action: closeDialog }]
             });
             return;
@@ -3339,7 +2969,7 @@
             if (sydneyNpc) {
               sydneyNpc.x = npc.x + 28;
               sydneyNpc.y = npc.y + 6;
-              sydneyNpc.role = 'Izba 103 (S Mapekom)';
+              sydneyNpc.role = 'Na izbe s Mapekom';
             }
             gameState.sydneyFollowing = false;
             gameState.sydneyRescuedToMapek = true;
@@ -3350,8 +2980,8 @@
             openDialog({
               portraitKey: 'mapek',
               speaker: 'Mapek',
-              role: 'Izba 103',
-              text: 'Oslobodil si Sydney Sweeny z klietky a priviedol si ju sem! Úloha je splnená a Sydney ostáva tu na Izbe 103 so mnou. Tu máš +8 korún odmenu!',
+              role: 'Izba',
+              text: 'Oslobodil si Sydney Sweeny z klietky a priviedol si ju sem! Úloha je splnená a Sydney ostáva tu na izbe so mnou. Tu máš +8 korún odmenu!',
               choices: [{ label: '🎉 Úloha splnená!', action: closeDialog }]
             });
             return;
@@ -3361,8 +2991,8 @@
             openDialog({
               portraitKey: 'mapek',
               speaker: 'Mapek',
-              role: 'Izba 103',
-              text: 'Grindererr, prosím ťa! Na mape je klietka, v ktorej je uväznená žena menom Sydney Sweeny. Osloboď ju z klietky (pomocou lockpicku) a prines ju sem za mnou do Izby 103!',
+              role: 'Izba',
+              text: 'Grindererr, prosím ťa! Na mape je klietka, v ktorej je uväznená žena menom Sydney Sweeny. Osloboď ju z klietky (pomocou lockpicku) a prines ju sem za mnou!',
               choices: [
                 {
                   label: '🔓 Prijať úlohu — oslobodiť Sydney Sweeny z klietky',
@@ -3379,8 +3009,8 @@
             openDialog({
               portraitKey: 'mapek',
               speaker: 'Mapek',
-              role: 'Izba 103',
-              text: 'Stále čakám, kým oslobodíš Sydney Sweeny z klietky a privedieš ju sem na Izbu 103!',
+              role: 'Izba',
+              text: 'Stále čakám, kým oslobodíš Sydney Sweeny z klietky a privedieš ju sem na izbu!',
               choices: [{ label: 'Už idem pre ňu.', action: closeDialog }]
             });
           }
@@ -3392,8 +3022,8 @@
             openDialog({
               portraitKey: 'sydney',
               speaker: 'Sydney Sweeny',
-              role: 'Izba 103 (S Mapekom)',
-              text: 'Ďakujem, že si ma oslobodila a priviedla k Mapekovi — ostávam tu s ním na Izbe 103!',
+              role: 'Na izbe s Mapekom',
+              text: 'Ďakujem, že si ma oslobodila a priviedla k Mapekovi — ostávam tu s ním na izbe!',
               choices: [{ label: 'Super, majte sa fajn!', action: closeDialog }]
             });
             return;
@@ -3404,7 +3034,7 @@
               portraitKey: 'sydney',
               speaker: 'Sydney Sweeny',
               role: 'Ide s tebou za Mapekom',
-              text: 'Poďme už za Mapekom do Izby 103, kde budem v bezpečí!',
+              text: 'Poďme už za Mapekom do jeho izby, kde budem v bezpečí!',
               choices: [{ label: 'Ideme za Mapekom.', action: closeDialog }]
             });
             return;
@@ -3482,148 +3112,12 @@
           return;
         }
 
-        if (npc.id === 'pacient_yebeq') {
-          if (gameState.yebeqQuestDone) {
-            openDialog({
-              portraitKey: 'yebeq',
-              speaker: 'Yebeq',
-              role: 'Izba 112 (Home office)',
-              text: 'Ten obrázok na USB kľúči je parádny, zachránil si mi celý home office! Ďakujem ešte raz, Grindererr!',
-              choices: [{ label: 'Nech sa darí pri práci, Yebeq!', action: closeDialog }]
-            });
-            return;
-          }
-
-          if (hasItem('yebeq_usb_drive')) {
-            openDialog({
-              portraitKey: 'yebeq',
-              speaker: 'Yebeq',
-              role: 'Izba 112 (Home office)',
-              text: 'Super, priniesol si USB kľúč s nakresleným obrázkom z R-Comp! Presne toto som potreboval na home office. Tu máš +6 korún odmenu!',
-              choices: [
-                {
-                  label: '💾 Odovzdať USB kľúč s obrázkom Yebeqovi (+6 korún)',
-                  action: () => {
-                    removeItemFromInventory('yebeq_usb_drive');
-                    gameState.yebeqQuestDone = true;
-                    gameState.coins += 6;
-                    AudioSys.coin();
-                    AudioSys.heal();
-                    updateHUD();
-                    showToast('💾 Úloha pre Yebeqa je splnená! Odovzdal si USB kľúč s obrázkom (+6 korún).', 'success');
-                    closeDialog();
-                  }
-                }
-              ]
-            });
-            return;
-          }
-
-          if (!gameState.yebeqQuestStarted) {
-            openDialog({
-              portraitKey: 'yebeq',
-              speaker: 'Yebeq',
-              role: 'Izba 112',
-              text: 'Čau Grindererr, prosím ťa — mám dnes home office, ale tu na Izbe 112 nemám počítač! Choď do počítačovej herne R-Comp, nakresli mi obrázok a stiahni ho na USB kľúč, ktorý mi potom donesieš.',
-              choices: [
-                {
-                  label: '🎨 Prijať úlohu — ísť do R-Comp nakresliť obrázok na USB kľúč',
-                  action: () => {
-                    gameState.yebeqQuestStarted = true;
-                    showToast('🎨 Úloha od Yebeqa: Choď do R-Comp, nakresli obrázok [E] a stiahni ho na USB kľúč!', 'info');
-                    closeDialog();
-                  }
-                },
-                { label: 'Zatiaľ nie, Yebeq.', action: closeDialog }
-              ]
-            });
-          } else {
-            openDialog({
-              portraitKey: 'yebeq',
-              speaker: 'Yebeq',
-              role: 'Izba 112',
-              text: 'Stále čakám na ten obrázok na USB kľúči! Nájdeš grafický počítač v R-Comp [E].',
-              choices: [{ label: 'Už idem kresliť do R-Comp.', action: closeDialog }]
-            });
-          }
-          return;
-        }
-
-        if (npc.id === 'pacient_olkobolko') {
-          if (gameState.olkoQuestDone) {
-            openDialog({
-              portraitKey: 'olkobolko',
-              speaker: 'OlkoBolko',
-              role: 'Izba 105',
-              text: 'Tajný recept na výrobu látky Plastik už máš vo vrecku, Grindererr! Pozor na presných 142 °C!',
-              choices: [{ label: 'Jasné, OlkoBolko!', action: closeDialog }]
-            });
-            return;
-          }
-
-          if (!gameState.olkoQuestStarted) {
-            openDialog({
-              portraitKey: 'olkobolko',
-              speaker: 'OlkoBolko',
-              role: 'Izba 105',
-              text: 'Chceš môj tajný recept na výrobu vymyslenej látky Plastik? Dám ti ho len vtedy, keď si o nej najprv prečítaš viac informácií — zájdi do Knižnice Sučany, nájdi knihu o látke Plastik a preštuduj ju!',
-              choices: [
-                {
-                  label: '📚 Prijať úlohu — ísť do knižnice prečítať si o látke Plastik',
-                  action: () => {
-                    gameState.olkoQuestStarted = true;
-                    showToast('📚 Úloha od OlkoBolka: Choď do Knižnice Sučany a prečítaj si knihu o látke Plastik [E]!', 'info');
-                    closeDialog();
-                  }
-                },
-                { label: 'Zatiaľ nie.', action: closeDialog }
-              ]
-            });
-            return;
-          }
-
-          if (!gameState.plastikBookRead) {
-            openDialog({
-              portraitKey: 'olkobolko',
-              speaker: 'OlkoBolko',
-              role: 'Izba 105',
-              text: 'Ešte si nečítal tú knihu v Knižnici Sučany! Choď tam, nájdi knihu o látke Plastik [E] a až potom sa vráť.',
-              choices: [{ label: 'Dobre, idem do knižnice.', action: closeDialog }]
-            });
-            return;
-          }
-
-          openDialog({
-            portraitKey: 'olkobolko',
-            speaker: 'OlkoBolko',
-            role: 'Izba 105',
-            text: 'Vidím, že si si v knižnici prečítal text o látke Plastik! Tajný recept ti dám až vtedy, keď prekonáš môj 12-otázkový kvíz z toho textu. Trúfaš si?',
-            choices: [
-              {
-                label: '🧪 Spustiť kvíz (12 otázok o látke Plastik)',
-                action: () => {
-                  closeDialog();
-                  openOlkoQuizModal();
-                }
-              },
-              {
-                label: '📘 Najprv si ešte raz prečítam text v inventári',
-                action: () => {
-                  closeDialog();
-                  openPlastikBookModal();
-                }
-              }
-            ]
-          });
-          return;
-        }
-
         if (npc.id === 'pacient_dutinky') {
           if (hasItem('broken_pc')) {
             openDialog({
               portraitKey: 'dutinky',
               speaker: 'Dutinky',
-              role: 'Izba 102 (Oprava techniky)',
+              role: 'Izba (Oprava techniky)',
               text: 'Aha, tak ten herný počítač z R-Comp ti pri Counter Strike skapal! Opravím ti ho za 20 korún.',
               choices: [
                 {
@@ -3666,7 +3160,7 @@
             openDialog({
               portraitKey: 'makla',
               speaker: 'Pacient Makla',
-              role: 'Izba 108',
+              role: 'Izba',
               text: 'Už idem za riaditeľom Czechiaa vybaviť úplatok a odchod domov!',
               choices: [{ label: 'Držím palce!', action: closeDialog }]
             });
@@ -3677,7 +3171,7 @@
             openDialog({
               portraitKey: 'makla',
               speaker: 'Pacient Makla',
-              role: 'Izba 108',
+              role: 'Izba',
               text: 'Automat je tu! Každé zatočenie stojí 1 korunu — roztoč to, nech padne 3× 7 a vyhráme Loto na podplatenie riaditeľa Czechiaa!',
               choices: [
                 {
@@ -3697,7 +3191,7 @@
             openDialog({
               portraitKey: 'makla',
               speaker: 'Pacient Makla',
-              role: 'Izba 108',
+              role: 'Izba',
               text: 'Paráda, Grindererr, doniesol si výherný automat z krčmy! Hneď ho tu zapojíme a ideme točiť Loto.',
               choices: [
                 {
@@ -3718,7 +3212,7 @@
             openDialog({
               portraitKey: 'makla',
               speaker: 'Pacient Makla',
-              role: 'Izba 108',
+              role: 'Izba',
               text: 'Počúvaj Grindererr, prosím ťa — ukradni pre mňa výherný automat z krčmy! Chcem na ňom vyhrať Loto, podplatiť riaditeľa Czechiaa a konečne vypadnúť domov!',
               choices: [
                 {
@@ -3736,7 +3230,7 @@
             openDialog({
               portraitKey: 'makla',
               speaker: 'Pacient Makla',
-              role: 'Izba 108',
+              role: 'Izba',
               text: 'Stále čakám na ten výherný automat z krčmy! Bez neho nevyhrám Loto ani nepodplatím riaditeľa Czechiaa.',
               choices: [{ label: 'Už poň idem do krčmy.', action: closeDialog }]
             });
@@ -3745,41 +3239,13 @@
         }
 
         if (npc.id === 'riaditel_czechiaa') {
-          if (gameState.lauraReturnedToRoom100) {
-            openDialog({
-              portraitKey: 'czechiaa',
-              speaker: 'Riaditeľ Czechiaa',
-              role: 'Riaditeľ kliniky',
-              text: 'Výborne, Grindererr! Laura je znova v bezpečí v Izbe 100. Ďakujem ti za pomoc s touto úlohou!',
-              choices: [{ label: 'Rado sa stalo, pán riaditeľ.', action: closeDialog }]
-            });
-          } else if (!gameState.czechiaaQuestStarted) {
-            openDialog({
-              portraitKey: 'czechiaa',
-              speaker: 'Riaditeľ Czechiaa',
-              role: 'Riaditeľ kliniky',
-              text: 'Grindererr, prosím ťa — pacientka Laura videla v budove nejaké entity, úplne sa zľakla a utiekla do západného hustého lesa! Choď ju nájsť a priveď ju naspäť do Izby 100.',
-              choices: [
-                {
-                  label: '🌲 Prijať úlohu — nájsť Lauru v lese a dostať ju na Izbu 100',
-                  action: () => {
-                    gameState.czechiaaQuestStarted = true;
-                    showToast('🌲 Nová úloha od Riaditeľa Czechiaa: Nájdi Lauru v západnom hustom lese!', 'info');
-                    closeDialog();
-                  }
-                },
-                { label: 'Zatiaľ nie, pán riaditeľ.', action: closeDialog }
-              ]
-            });
-          } else {
-            openDialog({
-              portraitKey: 'czechiaa',
-              speaker: 'Riaditeľ Czechiaa',
-              role: 'Riaditeľ kliniky',
-              text: 'Laura je stále v tom západnom hustom lese! Choď za ňou a postaraj sa, aby sa vrátila do Izby 100.',
-              choices: [{ label: 'Už na tom pracujem, pán riaditeľ.', action: closeDialog }]
-            });
-          }
+          openDialog({
+            portraitKey: 'czechiaa',
+            speaker: 'Riaditeľ Czechiaa',
+            role: 'Riaditeľ kliniky',
+            text: 'Vitaj v mojej kancelárii, Grindererr. Dohliadam na chod celej Psychiatrickej kliniky Sučany — drž sa liečebného poriadku a spolupracuj s Doktorom Allsamom.',
+            choices: [{ label: 'Rozumiem, pán riaditeľ.', action: closeDialog }]
+          });
           return;
         }
 
@@ -3896,7 +3362,7 @@
             openDialog({
               portraitKey: 'marcus',
               speaker: 'Pacient Marcus',
-              role: 'Izba 107',
+              role: 'Izba',
               text: 'Už stačilo, Grindererr... Máš fakt tvrdú ranu. Budem sekať dobrotu.',
               choices: [{ label: 'To som rád.', action: closeDialog }]
             });
@@ -3904,8 +3370,8 @@
             openDialog({
               portraitKey: 'marcus',
               speaker: 'Pacient Marcus',
-              role: 'Izba 107',
-              text: 'Čo tu hľadáš, Šaňo?! Toto je moja Izba 107! Buď vypadneš, alebo si to rozdáme na päste!',
+              role: 'Izba',
+              text: 'Čo tu hľadáš, Šaňo?! Toto je moja izba! Buď vypadneš, alebo si to rozdáme na päste!',
               choices: [
                 {
                   label: '🥊 Vyzvať Marcusa na pästný súboj!',
@@ -3923,7 +3389,7 @@
             openDialog({
               portraitKey: 'stick',
               speaker: 'Pacient Stick',
-              role: 'Izba 106',
+              role: 'Izba',
               text: 'Ďakujem ešte raz za tú fľašku, Šaňo! Zachránil si mi deň.',
               choices: [{ label: 'Pohoda, Stick.', action: closeDialog }]
             });
@@ -3940,7 +3406,7 @@
               openDialog({
                 portraitKey: 'stick',
                 speaker: 'Pacient Stick',
-                role: 'Izba 106',
+                role: 'Izba',
                 text: 'Stihol si to načas! Daj sem tú Vodku, už sa celý trasiem!',
                 choices: [
                   {
@@ -3962,7 +3428,7 @@
               openDialog({
                 portraitKey: 'stick',
                 speaker: 'Pacient Stick',
-                role: 'Izba 106',
+                role: 'Izba',
                 text: `Rýchlo! Zostáva ti len ${formatSeconds(gameState.stickVodkaTimer)}! Utekaj do Potravín Štiavnička po Vodku za 5 korún!`,
                 choices: [{ label: 'Už utekám!', action: closeDialog }]
               });
@@ -3971,7 +3437,7 @@
             openDialog({
               portraitKey: 'stick',
               speaker: 'Pacient Stick',
-              role: 'Izba 106',
+              role: 'Izba',
               text: 'Počuj, Grindererr... Potrebujem súrne Vodku z Potravín Štiavnička (stojí 5 korún). Ak mi ju prinesieš do 30 sekúnd, dám ti odmenu. Ak to nestihneš, odpadnem na 5 minút!',
               choices: [
                 {
@@ -3988,92 +3454,44 @@
             });
           }
         } else if (npc.id === 'pacientka_laura') {
-          if (gameState.lauraReturnedToRoom100) {
+          if (gameState.lauraCleaned) {
             openDialog({
               portraitKey: 'laura',
               speaker: 'Laura',
-              role: 'Izba 100',
-              text: 'Už som späť v svojej Izbe 100 a tie entity z lesa sú preč... Ďakujem, Grindererr!',
-              choices: [{ label: 'Hlavne, že si v poriadku, Laura.', action: closeDialog }]
+              role: 'Izba (Odpadnutá po Save)',
+              text: 'Bleee... *grc*... myslela som si, že je to malinovka... ale úlohu máš splnenú, Šaňo...',
+              choices: [{ label: 'Radšej ťa nechám ležať...', action: closeDialog }]
             });
-            return;
-          }
-
-          if (gameState.lauraKnockoutTimer > 0) {
-            showToast(`🤢 Laura vypila Savo a je odpadnutá v lese! Preberie sa o ${formatSeconds(gameState.lauraKnockoutTimer)}.`, 'warn');
-            return;
-          }
-
-          if (gameState.lauraAwakeInForest) {
+          } else if (hasItem('savo')) {
             openDialog({
               portraitKey: 'laura',
               speaker: 'Laura',
-              role: 'Hustý les (Prebratá po Save)',
-              text: 'Uf... hlava sa mi ešte točí po tom Save, ale už som na nohách a po tých entitách ani stopy.',
+              role: 'Izba',
+              text: 'Jéj, ty si mi naozaj priniesol Savo z Potravín Štiavnička! Vyzerá to ako chutná modrá malinovka, môžem si glgnúť?',
               choices: [
                 {
-                  label: '🏥 Povedať Laure, nech sa vráti naspäť na Izbu 100',
+                  label: '🧴 Odovzdať Savo Laure (+2 koruny odmena)',
                   action: () => {
-                    npc.x = 20.5 * TILE_SIZE;
-                    npc.y = 4.8 * TILE_SIZE;
-                    npc.role = 'Izba 100';
-                    gameState.lauraAwakeInForest = false;
-                    gameState.lauraReturnedToRoom100 = true;
+                    removeItemFromInventory('savo');
                     gameState.lauraCleaned = true;
-                    gameState.coins += 4;
+                    gameState.lauraSickCollapsed = true;
+                    gameState.coins += 2;
+                    AudioSys.hurt();
                     AudioSys.coin();
-                    AudioSys.heal();
                     updateHUD();
-                    showToast('🏥 Laura sa vrátila do Izby 100! Úloha od Riaditeľa Czechiaa je splnená (+4 koruny).', 'success');
+                    showToast('🤢 Laura vypila Savo, zvracia a odpadla — ale úloha je splnená! (+2 koruny)', 'success');
                     closeDialog();
                   }
                 }
-              ]
-            });
-            return;
-          }
-
-          if (!gameState.czechiaaQuestStarted) {
-            openDialog({
-              portraitKey: 'laura',
-              speaker: 'Laura',
-              role: 'Hustý les',
-              text: 'Pšššt! Videla som entity a utiekla som sem do lesa... Najprv sa porozprávaj s Riaditeľom Czechiaa, určite ma hľadá!',
-              choices: [{ label: 'Dobre, zájdem najprv za Riaditeľom Czechiaa.', action: closeDialog }]
-            });
-            return;
-          }
-
-          if (hasItem('savo')) {
-            openDialog({
-              portraitKey: 'laura',
-              speaker: 'Laura',
-              role: 'Hustý les',
-              text: 'Okej, pôjdem s tebou z lesa preč, ale len pod podmienkou, že mi dáš to Savo! Máš ho?',
-              choices: [
-                {
-                  label: '🧴 Odovzdať Savo Laure',
-                  action: () => {
-                    removeItemFromInventory('savo');
-                    gameState.lauraGivenSavo = true;
-                    gameState.lauraSickCollapsed = true;
-                    gameState.lauraKnockoutTimer = 180;
-                    AudioSys.hurt();
-                    updateHUD();
-                    showToast('🤢 Laura vypila Savo a odpadla v lese na 3 minúty (03:00)!', 'warn');
-                    closeDialog();
-                  }
-                },
-                { label: 'Ešte si ho nechám.', action: closeDialog }
               ]
             });
           } else {
             openDialog({
               portraitKey: 'laura',
               speaker: 'Laura',
-              role: 'Hustý les',
-              text: 'Videla som v budove strašidelné entity a utiekla som sem do lesa! Odídem odtiaľto iba pod podmienkou, keď mi prinesieš Savo z Potravín Štiavnička (stojí 1 korunu)!',
-              choices: [{ label: 'Dobre, idem ti kúpiť Savo do Potravín Štiavnička.', action: closeDialog }]
+              role: 'Izba',
+              text: 'Ahoj Grindererr, tu v izbe je strašný neporiadok a nemám čistiaci prostriedok. Prinesieš mi prosím Savo z Potravín Štiavnička (stojí 1 korunu)?',
+              choices: [{ label: 'Jasné, skočím do obchodu po Savo.', action: closeDialog }]
             });
           }
         } else if (npc.id === 'taxikar_fero') {
@@ -4133,7 +3551,7 @@
           });
         } else if (npc.id === 'obsluha_mcdonald') {
           openDialog({
-            portraitKey: 'mcdonald',
+            portraitKey: 'peso',
             speaker: 'Obsluha McDonald’s',
             role: 'McDonald’s Sučany',
             text: 'Vitajte v McDonald’s Sučany! Kuchyňa sa práve rozbieha.',
@@ -4210,8 +3628,8 @@
           openDialog({
             portraitKey: npc.portraitKey,
             speaker: npc.name,
-            role: npc.role || 'Izba',
-            text: `Ahoj Grindererr! Som ${npc.name} a mám tu svoju izbu (${npc.role || 'oddelenie'}) v Psychiatrii Sučany.`,
+            role: 'Izba',
+            text: `Ahoj Grindererr! Som ${npc.name} a mám tu svoju izbu v Psychiatrii Sučany.`,
             choices: [{ label: 'Čau!', action: closeDialog }]
           });
         }
@@ -4268,9 +3686,6 @@
             'Vypil si Savo!',
             'To naozaj nebola limonáda! Savo okamžite ukončilo tvoje pôsobenie na Psychiatrii Sučany.'
           );
-        } else if (item.id === 'plastik_book_notes') {
-          document.getElementById('inventoryModal').classList.add('hidden');
-          openPlastikBookModal();
         }
       }
 
@@ -4316,20 +3731,20 @@
         const quests = [
           {
             title: '1. Získaj Steroidy od Doktora Allsama',
-            desc: 'Navštív Doktora Allsama v ambulancii a priprav sa na Marcusa.',
+            desc: 'Navštív Doktora Allsama v ľavej hornej ambulancii a priprav sa na Marcusa.',
             done: gameState.hasSteroids,
             locked: false
           },
           {
-            title: '2. Poraz Pacienta Marcusa (Izba 107)',
-            desc: 'Vojdi do Izby 107 a vyhraj pästný súboj nad Marcusom (vyžaduje Steroidy).',
+            title: '2. Poraz Pacienta Marcusa',
+            desc: 'Vojdi do izby Marcusa a vyhraj pästný súboj nad Marcusom.',
             done: gameState.marcusDefeated,
             locked: false
           },
           {
-            title: '3. Riaditeľ Czechiaa: Nájdi Lauru v lese, daj jej Savo a po 3 minútach ju pošli na Izbu 100',
-            desc: 'Oslov Riaditeľa Czechiaa, daj Laure v lese Savo (odpadne na 3 min), po prebratí jej povedz nech sa vráti do Izby 100.',
-            done: gameState.lauraReturnedToRoom100,
+            title: '3. Prines Savo Laure',
+            desc: 'Kúp Savo za 1 korunu v Potravinách Štiavnička a odnes ho Laure.',
+            done: gameState.lauraCleaned,
             locked: false
           },
           {
@@ -4341,7 +3756,7 @@
             locked: !finalUnlocked
           },
           {
-            title: '5. Doniesť Vodku Stickovi (Izba 106) do 30 sekúnd',
+            title: '5. Doniesť Vodku Stickovi do 30 sekúnd',
             desc: 'Kúp Vodku za 5 korún v Potravinách Štiavnička a stihni ju odniesť Stickovi skôr, než odpadne.',
             done: gameState.stickQuestDone,
             locked: false
@@ -4353,51 +3768,39 @@
             locked: false
           },
           {
-            title: '7. Makla (Izba 108): Výherný automat z krčmy a Loto (3× 7)',
+            title: '7. Makla: Výherný automat z krčmy a Loto (3× 7)',
             desc: 'Ukradni výherný automat z krčmy pre Maklu, vytoč 3× 7 medzi 20. a 25. pokusom a sleduj jeho odchod domov cez riaditeľa Czechiaa.',
             done: gameState.maklaGone,
             locked: false
           },
           {
             title: '8. Streamovať Counter Strike',
-            desc: `V R-Comp streamuj CS a strieľaj postavy. Po poruche oprav PC u Dutinkyho (Izba 102) za 20 korún a v 2. fáze dosiahni ${gameState.csFrags}/100 fragov.`,
+            desc: `V R-Comp streamuj CS a strieľaj postavy. Po poruche oprav PC u Dutinkyho za 20 korún a v 2. fáze dosiahni ${gameState.csFrags}/100 fragov.`,
             done: gameState.csQuestDone,
             locked: false
           },
           {
-            title: '9. Peso (Izba 109): Nájdi Emu a Ninu, Lízatko a Pexeso',
-            desc: 'Nájdi Emu a Ninu v lese, kúp Lízatko za 5 korún v obchode, poskladaj Pexeso a priveď ich do Izby 109.',
+            title: '9. Peso: Nájdi Emu a Ninu, Lízatko a Pexeso',
+            desc: 'Nájdi Emu a Ninu v lese, kúp Lízatko za 5 korún v obchode, poskladaj Pexeso a priveď ich k Pesovi.',
             done: gameState.pesoQuestDone,
             locked: false
           },
           {
-            title: '10. Tooki (Izba 111): Medené káble, Vajda a odblankovanie',
-            desc: 'Po rozhovore s Tookim zober medené káble v západnom lese, odblankuj ich u Vajdu a prines Tookimu.',
+            title: '10. Tooki: Medené káble, Vajda a odblankovanie',
+            desc: 'Po rozhovore s Tookim zober medené káble na opačnej strane mapy, odblankuj ich u Vajdu a prines Tookimu.',
             done: gameState.tookiQuestDone,
             locked: false
           },
           {
-            title: '11. Mijan (Izba 110): Činky z Gymu a čistenie záchodov (Izba 101)',
-            desc: 'Ukradni činky v Gyme pre Mijana (ostanú v Izbe 110), a keď kompletne osere záchody v Izbe 101, vyčisti ich v minihre.',
+            title: '11. Mijan: Činky z Gymu a čistenie osratých záchodov',
+            desc: 'Ukradni činky v Gyme pre Mijana (ostanú v jeho izbe), a keď kompletne osere záchody, vyčisti ich v minihre na WC.',
             done: gameState.mijanQuestDone,
             locked: false
           },
           {
-            title: '12. Mapek (Izba 103): Osloboď Sydney Sweeny z klietky cez lockpick',
-            desc: 'Odomkni klietku so Sydney Sweeny cez minihru lockpick, priveď ju do Izby 103 a nechaj ju tam s Mapekom.',
+            title: '12. Mapek: Osloboď Sydney Sweeny z klietky cez lockpick',
+            desc: 'Odomkni klietku so Sydney Sweeny cez minihru lockpick, priveď ju k Mapekovi a nechaj ju na jeho izbe.',
             done: gameState.sydneyRescuedToMapek,
-            locked: false
-          },
-          {
-            title: '13. OlkoBolko (Izba 105): Kniha o látke Plastik a 12-otázkový kvíz',
-            desc: 'Prečítaj si v Knižnici Sučany knihu o výrobe látky Plastik (máš ju aj v inventári) a odpovedz správne na všetkých 12 otázok u OlkoBolka.',
-            done: gameState.olkoQuestDone,
-            locked: false
-          },
-          {
-            title: '14. Yebeq (Izba 112): Obrázok v R-Comp a USB kľúč pre home office',
-            desc: 'V počítačovej herni R-Comp nakresli na grafickom PC obrázok, stiahni ho na USB kľúč a odnes Yebeqovi do Izby 112.',
-            done: gameState.yebeqQuestDone,
             locked: false
           }
         ];
@@ -4483,44 +3886,25 @@
 
       function executeCombatTurn(moveType) {
         if (!combatState.active) return;
-        const hasSteroids = Boolean(gameState.steroidsActive);
-        const mult = hasSteroids ? 2 : 1;
+        const mult = gameState.steroidsActive ? 2 : 1;
         let playerDmg = 0;
         let guardActive = false;
         let logMsg = '';
 
         if (moveType === 'jab') {
-          playerDmg = hasSteroids ? (12 + Math.floor(Math.random() * 5)) * mult : 1;
-          logMsg = hasSteroids
-            ? `Zasadil si rýchly direkt za ${playerDmg} DMG! `
-            : `Zasadil si rýchly direkt, ale bez Steroidov od Allsama len za ${playerDmg} DMG! `;
+          playerDmg = (12 + Math.floor(Math.random() * 5)) * mult;
+          logMsg = `Zasadil si rýchly direkt za ${playerDmg} DMG! `;
         } else if (moveType === 'hook') {
           if (Math.random() < 0.78) {
-            playerDmg = hasSteroids ? (20 + Math.floor(Math.random() * 7)) * mult : 2;
-            logMsg = hasSteroids
-              ? `Tvrdý hák trafil presne na bradu za ${playerDmg} DMG! `
-              : `Tvrdý hák trafil, no bez Steroidov Marcus takmer nič necíti (${playerDmg} DMG)! `;
+            playerDmg = (20 + Math.floor(Math.random() * 7)) * mult;
+            logMsg = `Tvrdý hák trafil presne na bradu za ${playerDmg} DMG! `;
           } else {
             logMsg = 'Tvoj tvrdý hák minul Marcusovu hlavu! ';
           }
         } else if (moveType === 'guard') {
           guardActive = true;
-          playerDmg = hasSteroids ? 7 * mult : 0;
-          logMsg = hasSteroids
-            ? `Zdvihol si kryt a kontroval za ${playerDmg} DMG! `
-            : 'Zdvihol si kryt, ale bez Steroidov si Marcusa vôbec neohrozil (0 DMG)! ';
-        }
-
-        if (!hasSteroids) {
-          combatState.marcusHp = Math.max(1, combatState.marcusHp - playerDmg);
-          combatState.animPhase += 1.5;
-
-          const crushingMarcusDmg = guardActive ? 38 : 55;
-          damagePlayer(crushingMarcusDmg);
-          logMsg += `Bez Steroidov je Marcus príliš silný a rozdrvil ťa ranou za -${crushingMarcusDmg} HP!`;
-          document.getElementById('combatLog').textContent = logMsg;
-          updateCombatUI();
-          return;
+          playerDmg = 7 * mult;
+          logMsg = `Zdvihol si kryt a kontroval za ${playerDmg} DMG! `;
         }
 
         combatState.marcusHp = Math.max(0, combatState.marcusHp - playerDmg);
@@ -4805,11 +4189,6 @@
               ctx.fillStyle = '#38bdf8';
               ctx.fillRect(x + 13, y + 8, 18, 9);
             }
-          } else if (r === 28 && c === 19) {
-            ctx.fillStyle = '#09090b';
-            ctx.fillRect(x + 11, y + 6, 22, 13);
-            ctx.fillStyle = '#f472b6';
-            ctx.fillRect(x + 13, y + 8, 18, 9);
           }
         } else if (t === T.SLOT_MACHINE && !gameState.slotStolenFromPub) {
           ctx.fillStyle = '#b91c1c';
@@ -5211,6 +4590,7 @@
           const bodyX = x + swing;
           const bodyY = y - 6;
 
+          // Zavesený medený kábel zo stropu až po slučku okolo krku
           targetCtx.strokeStyle = '#f59e0b';
           targetCtx.lineWidth = 2.4;
           targetCtx.beginPath();
@@ -5218,24 +4598,28 @@
           targetCtx.lineTo(bodyX, bodyY - 24);
           targetCtx.stroke();
 
+          // Slučka okolo krku
           targetCtx.strokeStyle = '#d97706';
           targetCtx.lineWidth = 2.6;
           targetCtx.beginPath();
           targetCtx.ellipse(bodyX, bodyY - 23, 6.5, 2.8, 0, 0, Math.PI * 2);
           targetCtx.stroke();
 
+          // Visiace nohy
           targetCtx.strokeStyle = '#1c1917';
           targetCtx.lineWidth = 1.4;
           targetCtx.fillStyle = '#1e293b';
           targetCtx.fillRect(bodyX - 6, bodyY - 2, 5, 11);
           targetCtx.fillRect(bodyX + 1, bodyY - 2, 5, 11);
 
+          // Telo
           targetCtx.fillStyle = npc.coatColor;
           targetCtx.beginPath();
           targetCtx.roundRect(bodyX - 9, bodyY - 17, 18, 15, 4);
           targetCtx.fill();
           targetCtx.stroke();
 
+          // Hlava mierne naklonená
           targetCtx.fillStyle = npc.skinColor;
           targetCtx.beginPath();
           targetCtx.arc(bodyX + 1.5, bodyY - 29, 8.5, 0, Math.PI * 2);
@@ -5384,6 +4768,7 @@
 
         drawFountainObject();
 
+        // Kôpka medených káblov na opačnej (západnej) strane mapy (dá sa vziať až po prvej interakcii s Tookim)
         if (!gameState.copperCablesStolen && !gameState.cablesStripped && !gameState.tookiQuestDone) {
           const ccx = 3.2 * TILE_SIZE;
           const ccy = 18.5 * TILE_SIZE;
@@ -5418,6 +4803,7 @@
           ctx.fillText(label, ccx, ccy - 14);
         }
 
+        // Doručený výherný automat v izbe Pacienta Maklu
         if (gameState.slotDeliveredToMakla && !gameState.maklaGone) {
           const mx = 27.2 * TILE_SIZE;
           const my = 11.4 * TILE_SIZE;
@@ -5433,6 +4819,7 @@
           ctx.fillText('777', mx + 22, my + 18);
         }
 
+        // Činky ukradnuté z Gymu, ktoré ostanú po splnení úloh v Mijanovej izbe
         if (gameState.weightsDeliveredToMijan || gameState.mijanQuestDone) {
           const wx = 39.2 * TILE_SIZE;
           const wy = 11.6 * TILE_SIZE;
@@ -5443,6 +4830,7 @@
           ctx.fillRect(wx + TILE_SIZE - 9, wy + 12, 5, 18);
         }
 
+        // Klietka so Sydney Sweeny na mape (otvorí sa cez minihru lockpick)
         if (!gameState.sydneyRescuedToMapek) {
           const cx = 71.5 * TILE_SIZE;
           const cy = 15.5 * TILE_SIZE;
@@ -5465,53 +4853,6 @@
           ctx.fillStyle = gameState.sydneyCageUnlocked ? '#86efac' : '#fda4af';
           ctx.textAlign = 'center';
           ctx.fillText(cLabel, cx, cy - 36);
-        }
-
-        {
-          const bx = 34.5 * TILE_SIZE;
-          const by = 26.5 * TILE_SIZE;
-          ctx.fillStyle = '#0f172a';
-          ctx.strokeStyle = '#38bdf8';
-          ctx.lineWidth = 1.6;
-          ctx.beginPath();
-          ctx.roundRect(bx - 12, by - 9, 24, 18, 4);
-          ctx.fill();
-          ctx.stroke();
-
-          ctx.fillStyle = '#bae6fd';
-          ctx.fillRect(bx - 8, by - 5, 16, 10);
-
-          const bLabel = gameState.plastikBookRead ? '📘 Kniha: Plastik [E]' : '📘 Kniha o látke Plastik [E]';
-          ctx.font = '800 10px Inter, sans-serif';
-          const blw = ctx.measureText(bLabel).width + 12;
-          ctx.fillStyle = '#09090b';
-          ctx.strokeStyle = '#38bdf8';
-          ctx.lineWidth = 1.6;
-          ctx.beginPath();
-          ctx.roundRect(bx - blw / 2, by - 28, blw, 16, 4);
-          ctx.fill();
-          ctx.stroke();
-          ctx.fillStyle = '#7dd3fc';
-          ctx.textAlign = 'center';
-          ctx.fillText(bLabel, bx, by - 16);
-        }
-
-        if (!gameState.yebeqQuestDone) {
-          const ypx = 19.5 * TILE_SIZE;
-          const ypy = 28.0 * TILE_SIZE;
-          const ypLabel = gameState.yebeqQuestStarted ? '🎨 Grafický PC (Yebeq) [E]' : '🎨 Grafický PC [E]';
-          ctx.font = '800 10px Inter, sans-serif';
-          const yplw = ctx.measureText(ypLabel).width + 12;
-          ctx.fillStyle = '#09090b';
-          ctx.strokeStyle = '#f472b6';
-          ctx.lineWidth = 1.6;
-          ctx.beginPath();
-          ctx.roundRect(ypx - yplw / 2, ypy - 24, yplw, 16, 4);
-          ctx.fill();
-          ctx.stroke();
-          ctx.fillStyle = '#f9a8d4';
-          ctx.textAlign = 'center';
-          ctx.fillText(ypLabel, ypx, ypy - 12);
         }
 
         const renderables = [
@@ -5575,9 +4916,7 @@
               ? '🪢 Tooki (Obesený)'
               : (isStickKnocked
                 ? `💤 Stick (${formatSeconds(gameState.stickKnockoutTimer)})`
-                : (isLauraSick
-                  ? `🤢 Laura (${formatSeconds(gameState.lauraKnockoutTimer)})`
-                  : (npc.id === 'pacientka_laura' && gameState.lauraAwakeInForest ? '😵 Laura (Prebratá v lese)' : npc.name)));
+                : (isLauraSick ? '🤢 Laura (Vypila Savo)' : npc.name));
 
             ctx.font = '800 11px Inter, sans-serif';
             const tw = ctx.measureText(label).width + 14;
@@ -5612,6 +4951,7 @@
           }
         }
 
+        // Nápis nad budovou "Psychiatria Sučany"
         ctx.fillStyle = '#e3ddd3';
         ctx.strokeStyle = '#4a4640';
         ctx.lineWidth = 2.4;
@@ -5625,36 +4965,19 @@
         ctx.textAlign = 'center';
         ctx.fillText('Psychiatria Sučany', 21 * TILE_SIZE, 13.7 * TILE_SIZE + 19);
 
-        const roomLabels = [
-          [20.5, 6.2, 'IZBA 100'],
-          [25.5, 6.2, 'IZBA 101 (WC)'],
-          [30.5, 6.2, 'IZBA 102'],
-          [36.0, 6.2, 'IZBA 103'],
-          [42.0, 6.2, 'IZBA 104'],
-          [49.5, 6.2, 'IZBA 105'],
-          [8.5, 10.1, 'IZBA 106'],
-          [15.0, 10.1, 'IZBA 107'],
-          [26.0, 10.1, 'IZBA 108'],
-          [32.0, 10.1, 'IZBA 109'],
-          [38.0, 10.1, 'IZBA 110'],
-          [44.0, 10.1, 'IZBA 111'],
-          [50.5, 10.1, 'IZBA 112']
-        ];
-        for (const [rc, rr, rText] of roomLabels) {
-          ctx.font = '800 9px Inter, sans-serif';
-          const rw = ctx.measureText(rText).width + 12;
-          ctx.fillStyle = rText.includes('WC') ? '#dbeafe' : '#f1f5f9';
-          ctx.strokeStyle = rText.includes('WC') ? '#2563eb' : '#475569';
-          ctx.lineWidth = 1.5;
-          ctx.beginPath();
-          ctx.roundRect(rc * TILE_SIZE - rw / 2, rr * TILE_SIZE, rw, 17, 4);
-          ctx.fill();
-          ctx.stroke();
-          ctx.fillStyle = rText.includes('WC') ? '#1e3a8a' : '#0f172a';
-          ctx.textAlign = 'center';
-          ctx.fillText(rText, rc * TILE_SIZE, rr * TILE_SIZE + 12);
-        }
+        // Označenie miestnosti s toaletou (WC)
+        ctx.fillStyle = '#dbeafe';
+        ctx.strokeStyle = '#2563eb';
+        ctx.lineWidth = 1.8;
+        ctx.beginPath();
+        ctx.roundRect(24.0 * TILE_SIZE, 6.2 * TILE_SIZE, 3.0 * TILE_SIZE, 20, 4);
+        ctx.fill();
+        ctx.stroke();
+        ctx.fillStyle = '#1e3a8a';
+        ctx.font = '800 10px Inter, sans-serif';
+        ctx.fillText('🚻 TOALETA (WC)', 25.5 * TILE_SIZE, 6.2 * TILE_SIZE + 14);
 
+        // Označenie kancelárie riaditeľa kliniky
         ctx.fillStyle = '#fef3c7';
         ctx.strokeStyle = '#d97706';
         ctx.lineWidth = 1.8;
@@ -5666,6 +4989,7 @@
         ctx.font = '800 9px Inter, sans-serif';
         ctx.fillText('👔 RIADITEĽ CZECHIAA', 8.5 * TILE_SIZE, 6.2 * TILE_SIZE + 14);
 
+        // Nápisy na vonkajších budovách popri hlavnej ulici
         const shopSigns = [
           [8.5, 23.05, 5.8, 'POTRAVINY ŠTIAVNIČKA', '#385941', '#14532d'],
           [17.5, 23.05, 4.6, '🕹️ R-COMP HERŇA', '#1d4ed8', '#1e3a8a'],
@@ -5688,6 +5012,7 @@
           ctx.fillText(label, sc * TILE_SIZE, sr * TILE_SIZE + 15);
         }
 
+        // Nápis nad hydrantu
         const hx = 35.5 * TILE_SIZE;
         const hy = 18.0 * TILE_SIZE;
         ctx.font = '800 10px Inter, sans-serif';
@@ -5706,6 +5031,7 @@
         ctx.textAlign = 'center';
         ctx.fillText(hLabel, hx, hy - 3);
 
+        // Pouličné lampy popri chodníku
         const lamps = [
           [19.2 * TILE_SIZE, 16.5 * TILE_SIZE],
           [22.8 * TILE_SIZE, 16.5 * TILE_SIZE],
@@ -5813,9 +5139,6 @@
           closeStripCablesMinigame();
           closeCleanToiletMinigame();
           closeLockpickMinigame();
-          closePlastikBookModal();
-          closeOlkoQuizModal();
-          closeYebeqPaintModal();
           if (!gameState.maklaSpinning) {
             document.getElementById('maklaSlotModal').classList.add('hidden');
           }
@@ -5826,11 +5149,11 @@
           return;
         }
 
-        if (k === 'i' && !combatState.active && !hydrantMinigame.active && !csArena.active && !pexesoState.active && !stripCablesState.active && !cleanToiletState.active && !lockpickState.active && !olkoQuizState.active && !yebeqPaintState.active && !gameState.maklaSpinning) {
+        if (k === 'i' && !combatState.active && !hydrantMinigame.active && !csArena.active && !pexesoState.active && !stripCablesState.active && !cleanToiletState.active && !lockpickState.active && !gameState.maklaSpinning) {
           const invModal = document.getElementById('inventoryModal');
           invModal.classList.toggle('hidden');
           if (!invModal.classList.contains('hidden')) renderInventory();
-        } else if (k === 'q' && !combatState.active && !hydrantMinigame.active && !csArena.active && !pexesoState.active && !stripCablesState.active && !cleanToiletState.active && !lockpickState.active && !olkoQuizState.active && !yebeqPaintState.active && !gameState.maklaSpinning) {
+        } else if (k === 'q' && !combatState.active && !hydrantMinigame.active && !csArena.active && !pexesoState.active && !stripCablesState.active && !cleanToiletState.active && !lockpickState.active && !gameState.maklaSpinning) {
           const qModal = document.getElementById('questsModal');
           qModal.classList.toggle('hidden');
           if (!qModal.classList.contains('hidden')) renderQuests();
@@ -5842,7 +5165,7 @@
                 currentDialog.choices[0].action();
               }
             }
-          } else if (!combatState.active && !hydrantMinigame.active && !csArena.active && !pexesoState.active && !stripCablesState.active && !cleanToiletState.active && !lockpickState.active && !olkoQuizState.active && !yebeqPaintState.active && !gameState.maklaSpinning) {
+          } else if (!combatState.active && !hydrantMinigame.active && !csArena.active && !pexesoState.active && !stripCablesState.active && !cleanToiletState.active && !lockpickState.active && !gameState.maklaSpinning) {
             triggerNearestAction();
           }
         }
@@ -5934,22 +5257,6 @@
           }
         }
 
-        const yebeqPcX = 19.5 * TILE_SIZE;
-        const yebeqPcY = 28.5 * TILE_SIZE;
-        const yebeqPcDist = Math.hypot(yebeqPcX - player.x, yebeqPcY - player.y);
-        if (yebeqPcDist < bestDist && !gameState.yebeqQuestDone) {
-          bestDist = yebeqPcDist;
-          best = { type: 'yebeq_paint_pc', label: '🎨 Nakresliť obrázok pre Yebeqa [E]' };
-        }
-
-        const bookX = 34.5 * TILE_SIZE;
-        const bookY = 26.5 * TILE_SIZE;
-        const bookDist = Math.hypot(bookX - player.x, bookY - player.y);
-        if (bookDist < bestDist) {
-          bestDist = bookDist;
-          best = { type: 'read_plastik_book', label: '📘 Prečítať knihu o látke Plastik [E]' };
-        }
-
         const hx = 35.5 * TILE_SIZE;
         const hy = 18.5 * TILE_SIZE;
         const hd = Math.hypot(hx - player.x, hy - player.y);
@@ -5969,34 +5276,17 @@
         if (!nearest) return;
         if (nearest.type === 'npc') {
           interactWithNpc(nearest.data);
-        } else if (nearest.type === 'read_plastik_book') {
-          if (!gameState.plastikBookRead) {
-            gameState.plastikBookRead = true;
-            if (!hasItem('plastik_book_notes')) {
-              addItemToInventory({
-                id: 'plastik_book_notes',
-                name: 'Text o látke Plastik (Knižnica)',
-                icon: '📘',
-                desc: 'Výpisky z Knižnice Sučany o výrobe vymyslenej látky Plastik. Klikni pre prečítanie pred kvízom u OlkoBolka!',
-                usable: true,
-                useLabel: '📘 Prečítať text o látke Plastik'
-              });
-            }
-            updateHUD();
-            showToast('📘 Prečítal si knihu o výrobe látky Plastik — text máš uložený aj v inventári [I]!', 'success');
-          }
-          openPlastikBookModal();
         } else if (nearest.type === 'steal_gym_weights') {
           gameState.gymWeightsStolen = true;
           addItemToInventory({
             id: 'gym_weights',
             name: 'Činky z Gymu',
             icon: '🏋️',
-            desc: 'Ukradnuté na zemi v Gyme. Odnes ich Mijanovi do Izby 110!',
+            desc: 'Ukradnuté na zemi v Gyme. Odnes ich Mijanovi do jeho izby!',
             usable: false
           });
           AudioSys.coin();
-          showToast('🏋️ Ukradol si činky v Gyme! Odnes ich Mijanovi do Izby 110.', 'success');
+          showToast('🏋️ Ukradol si činky v Gyme! Odnes ich Mijanovi.', 'success');
         } else if (nearest.type === 'clean_toilets') {
           openCleanToiletMinigame();
         } else if (nearest.type === 'sydney_cage') {
@@ -6005,7 +5295,7 @@
           } else {
             gameState.sydneyFollowing = true;
             updateHUD();
-            showToast('🔓 Sydney Sweeny sa pridala ku Grinderovi! Odveď ju k Mapekovi do Izby 103.', 'success');
+            showToast('🔓 Sydney Sweeny sa pridala ku Grinderovi! Odveď ju k Mapekovi.', 'success');
           }
         } else if (nearest.type === 'steal_copper_cables') {
           if (!gameState.tookiQuestStarted) {
@@ -6017,7 +5307,7 @@
             id: 'copper_cables',
             name: 'Medené káble',
             icon: '🟠',
-            desc: 'Ukradnuté v západnom lese. Odnes ich Vajdovi na odblankovanie!',
+            desc: 'Ukradnuté na opačnej strane mapy. Odnes ich Vajdovi na odblankovanie!',
             usable: false
           });
           AudioSys.coin();
@@ -6028,17 +5318,17 @@
             id: 'stolen_slot_machine',
             name: 'Ukradnutý výherný automat',
             icon: '🎰',
-            desc: 'Vytiahnutý z krčmy. Odnes ho pacientovi Maklovi do Izby 108!',
+            desc: 'Vytiahnutý z krčmy. Odnes ho pacientovi Maklovi do jeho izby!',
             usable: false
           });
           AudioSys.coin();
-          showToast('🎰 Ukradol si výherný automat z krčmy! Odnes ho Maklovi do Izby 108.', 'success');
+          showToast('🎰 Ukradol si výherný automat z krčmy! Odnes ho Maklovi.', 'success');
         } else if (nearest.type === 'take_broken_pc') {
           addItemToInventory({
             id: 'broken_pc',
             name: 'Pokazený herný PC',
             icon: '💥',
-            desc: 'Pokazil sa pri streamovaní Counter Strike. Odnes ho Dutinkymu do Izby 102 na opravu (20 korún).',
+            desc: 'Pokazil sa pri streamovaní Counter Strike. Odnes ho Dutinkymu na opravu (20 korún).',
             usable: false
           });
           AudioSys.coin();
@@ -6051,12 +5341,6 @@
           showToast('💻 Opravený PC je späť v R-Comp! Stlač [E] a dokonči stream (cieľ: 100 fragov).', 'success');
         } else if (nearest.type === 'cs_stream') {
           startCounterStrikeStream();
-        } else if (nearest.type === 'yebeq_paint_pc') {
-          if (!gameState.yebeqQuestStarted) {
-            showToast('🎨 Najprv sa choď porozprávať s Yebeqom v Izbe 112!', 'warn');
-            return;
-          }
-          openYebeqPaintModal();
         } else if (nearest.type === 'hydrant') {
           openHydrantMinigame();
         }
@@ -6112,15 +5396,6 @@
             }
           }
 
-          if (gameState.lauraKnockoutTimer > 0 && !gameState.lauraReturnedToRoom100) {
-            gameState.lauraKnockoutTimer = Math.max(0, gameState.lauraKnockoutTimer - dt);
-            if (gameState.lauraKnockoutTimer === 0) {
-              gameState.lauraSickCollapsed = false;
-              gameState.lauraAwakeInForest = true;
-              showToast('😵 Laura sa po 3 minútach prebrala v lese! Choď za ňou a pošli ju na Izbu 100.', 'info');
-            }
-          }
-
           if (gameState.vodkaDrunkTimer > 0) {
             gameState.vodkaDrunkTimer = Math.max(0, gameState.vodkaDrunkTimer - dt);
             gameState.vodkaWanderTimer -= dt;
@@ -6172,11 +5447,6 @@
             !document.getElementById('csMinigameModal').classList.contains('hidden') ||
             !document.getElementById('pexesoModal').classList.contains('hidden') ||
             !document.getElementById('stripCablesModal').classList.contains('hidden') ||
-            !document.getElementById('cleanToiletModal').classList.contains('hidden') ||
-            !document.getElementById('lockpickModal').classList.contains('hidden') ||
-            !document.getElementById('plastikBookModal').classList.contains('hidden') ||
-            !document.getElementById('olkoQuizModal').classList.contains('hidden') ||
-            !document.getElementById('yebeqPaintModal').classList.contains('hidden') ||
             !document.getElementById('maklaSlotModal').classList.contains('hidden') ||
             !document.getElementById('inventoryModal').classList.contains('hidden') ||
             !document.getElementById('questsModal').classList.contains('hidden') ||
@@ -6186,10 +5456,6 @@
             csArena.active ||
             pexesoState.active ||
             stripCablesState.active ||
-            cleanToiletState.active ||
-            lockpickState.active ||
-            olkoQuizState.active ||
-            yebeqPaintState.active ||
             combatState.active;
 
           if (!anyModalOpen && gameState.collapsedTimer <= 0) {
@@ -6341,169 +5607,6 @@
         document.getElementById('btnCloseStripCables').onclick = closeStripCablesMinigame;
         document.getElementById('btnCloseCleanToilet').onclick = closeCleanToiletMinigame;
         document.getElementById('btnCloseLockpick').onclick = closeLockpickMinigame;
-        document.getElementById('btnClosePlastikBook').onclick = closePlastikBookModal;
-        document.getElementById('btnCloseOlkoQuiz').onclick = closeOlkoQuizModal;
-        document.getElementById('btnCloseYebeqPaint').onclick = closeYebeqPaintModal;
-
-        const ypCanvas = document.getElementById('yebeqPaintCanvas');
-        if (ypCanvas) {
-          const ypCtx = ypCanvas.getContext('2d');
-          const getPaintPos = (clientX, clientY) => {
-            const rect = ypCanvas.getBoundingClientRect();
-            return {
-              x: (clientX - rect.left) * (ypCanvas.width / rect.width),
-              y: (clientY - rect.top) * (ypCanvas.height / rect.height)
-            };
-          };
-
-          const startStroke = (clientX, clientY) => {
-            if (!yebeqPaintState.active) return;
-            const pos = getPaintPos(clientX, clientY);
-            yebeqPaintState.drawing = true;
-            yebeqPaintState.lastX = pos.x;
-            yebeqPaintState.lastY = pos.y;
-            yebeqPaintState.strokesCount += 1;
-
-            ypCtx.fillStyle = yebeqPaintState.color;
-            ypCtx.beginPath();
-            ypCtx.arc(pos.x, pos.y, yebeqPaintState.brushSize / 2, 0, Math.PI * 2);
-            ypCtx.fill();
-          };
-
-          const moveStroke = (clientX, clientY) => {
-            if (!yebeqPaintState.active || !yebeqPaintState.drawing) return;
-            const pos = getPaintPos(clientX, clientY);
-            ypCtx.strokeStyle = yebeqPaintState.color;
-            ypCtx.lineWidth = yebeqPaintState.brushSize;
-            ypCtx.lineCap = 'round';
-            ypCtx.lineJoin = 'round';
-            ypCtx.beginPath();
-            ypCtx.moveTo(yebeqPaintState.lastX, yebeqPaintState.lastY);
-            ypCtx.lineTo(pos.x, pos.y);
-            ypCtx.stroke();
-            yebeqPaintState.lastX = pos.x;
-            yebeqPaintState.lastY = pos.y;
-          };
-
-          const endStroke = () => {
-            yebeqPaintState.drawing = false;
-          };
-
-          ypCanvas.addEventListener('mousedown', (e) => startStroke(e.clientX, e.clientY));
-          ypCanvas.addEventListener('mousemove', (e) => moveStroke(e.clientX, e.clientY));
-          window.addEventListener('mouseup', endStroke);
-
-          ypCanvas.addEventListener('touchstart', (e) => {
-            e.preventDefault();
-            const t = e.touches[0];
-            if (t) startStroke(t.clientX, t.clientY);
-          }, { passive: false });
-          ypCanvas.addEventListener('touchmove', (e) => {
-            e.preventDefault();
-            const t = e.touches[0];
-            if (t) moveStroke(t.clientX, t.clientY);
-          }, { passive: false });
-          ypCanvas.addEventListener('touchend', endStroke);
-
-          document.querySelectorAll('.yebeq-color-btn').forEach((btn) => {
-            btn.onclick = () => {
-              yebeqPaintState.color = btn.getAttribute('data-color') || '#38bdf8';
-              document.querySelectorAll('.yebeq-color-btn').forEach((b) => b.classList.remove('ring-2', 'ring-white'));
-              btn.classList.add('ring-2', 'ring-white');
-            };
-          });
-
-          document.querySelectorAll('.yebeq-size-btn').forEach((btn) => {
-            btn.onclick = () => {
-              yebeqPaintState.brushSize = Number(btn.getAttribute('data-size')) || 9;
-              document.querySelectorAll('.yebeq-size-btn').forEach((b) => {
-                b.classList.remove('bg-pink-950', 'border-pink-400', 'text-pink-200');
-                b.classList.add('bg-slate-900', 'border-slate-700', 'text-slate-200');
-              });
-              btn.classList.remove('bg-slate-900', 'border-slate-700', 'text-slate-200');
-              btn.classList.add('bg-pink-950', 'border-pink-400', 'text-pink-200');
-            };
-          });
-
-          document.getElementById('btnClearYebeqCanvas').onclick = () => {
-            clearYebeqPaintCanvas();
-            AudioSys.talk();
-          };
-
-          document.getElementById('btnSaveYebeqUsb').onclick = () => {
-            if (yebeqPaintState.strokesCount < 1) {
-              document.getElementById('yebeqPaintStatusText').textContent =
-                '⚠️ Najprv nakresli na plátno aspoň kúsok obrázka pre Yebeqa!';
-              AudioSys.hurt();
-              return;
-            }
-            gameState.yebeqDrawingSavedOnUsb = true;
-            if (!hasItem('yebeq_usb_drive')) {
-              addItemToInventory({
-                id: 'yebeq_usb_drive',
-                name: 'USB kľúč s obrázkom pre Yebeqa',
-                icon: '💾',
-                desc: 'Obrázok nakreslený v R-Comp uložený na USB kľúči. Odnes ho Yebeqovi do Izby 112!',
-                usable: false
-              });
-            }
-            AudioSys.coin();
-            AudioSys.heal();
-            updateHUD();
-            closeYebeqPaintModal();
-            showToast('💾 Obrázok si stiahol na USB kľúč! Odnes ho Yebeqovi do Izby 112.', 'success');
-          };
-        }
-
-        const scCanvas = document.getElementById('stripCablesCanvas');
-        if (scCanvas) {
-          scCanvas.addEventListener('click', (e) => {
-            if (!stripCablesState.active || stripCablesState.completed) return;
-            const rect = scCanvas.getBoundingClientRect();
-            const scaleX = scCanvas.width / rect.width;
-            const scaleY = scCanvas.height / rect.height;
-            const mx = (e.clientX - rect.left) * scaleX;
-            const my = (e.clientY - rect.top) * scaleY;
-
-            for (const seg of stripCablesState.segments) {
-              if (seg.stripped) continue;
-              if (mx >= seg.x && mx <= seg.x + seg.w && my >= seg.y && my <= seg.y + seg.h) {
-                seg.hits += 1;
-                AudioSys.talk();
-                if (seg.hits >= seg.maxHits) {
-                  seg.stripped = true;
-                  stripCablesState.strippedCount += 1;
-                  AudioSys.coin();
-                }
-                document.getElementById('stripCablesProgressText').textContent =
-                  `Odblankované: ${stripCablesState.strippedCount} / ${stripCablesState.segments.length}`;
-                drawStripCablesScene();
-
-                if (stripCablesState.strippedCount === stripCablesState.segments.length) {
-                  stripCablesState.completed = true;
-                  removeItemFromInventory('copper_cables');
-                  gameState.cablesStripped = true;
-                  addItemToInventory({
-                    id: 'stripped_copper_cables',
-                    name: 'Odblankované medené káble',
-                    icon: '⚡',
-                    desc: 'Čisté odblankované medené káble od Vajdu. Odnes ich Tookimu do Izby 111!',
-                    usable: false
-                  });
-                  AudioSys.heal();
-                  updateHUD();
-                  document.getElementById('stripCablesStatusText').textContent =
-                    '⚡ Káble sú kompletne odblankované! Odnes ich Tookimu do Izby 111.';
-                  setTimeout(() => {
-                    closeStripCablesMinigame();
-                    showToast('⚡ Získal si odblankované medené káble! Odnes ich Tookimu.', 'success');
-                  }, 650);
-                }
-                break;
-              }
-            }
-          });
-        }
 
         const ctCanvas = document.getElementById('cleanToiletCanvas');
         if (ctCanvas) {
@@ -6651,6 +5754,7 @@
           }
         });
 
+        // Minihra výherného automatu u Maklu s animovaným točením valcov
         const maklaSymbols = ['🍒', '🍋', '🔔', '💎', '7'];
         let maklaReelTimers = [];
 
@@ -6847,7 +5951,7 @@
             id: 'savo',
             name: 'Savo',
             icon: '🧴',
-            desc: 'Savo môžeš odniesť Laure do západného lesa alebo vyskúšať túto pochutinu!',
+            desc: 'Savo môžeš odniesť Laure alebo vyskúšať túto pochutinu!',
             usable: true,
             useLabel: '🧴 Vyskúšať túto pochutinu'
           });
@@ -6879,33 +5983,36 @@
         document.getElementById('btnRestartGame').onclick = () => location.reload();
       }
 
-      // Inicializácia mapy, mincí, plátna a ovládania
+      // Inicializácia mapy, mincí, plátna a ovládania pred uzamknutím
       buildMap();
       spawnWorldCoins();
       resizeCanvas();
       bindUIEvents();
       updateHUD();
 
-      const LOCKED_BUILD_SUCANY_BETA = Object.freeze({
-        version: 'sucany-beta-complete-build',
-        lockedAt: '2026-12-15',
-        roomsNumberedFrom100: true,
-        denseWalkableWestForest: true,
-        czechiaaLauraSavoQuest: true,
-        olkobolkoLibraryBookAnd12Quiz: true,
-        yebeqRcompPaintUsbQuest: true,
-        marcusUnbeatableWithoutAllsamSteroids: true,
-        separateMcdonaldPortrait: true,
-        finalLocked: true
+      const LOCKED_BUILD_TOOKI_VAJDA = Object.freeze({
+        version: 'makla-slot-777-cs-peso-pexeso-mijan-wc-sydney-lockpick-tooki-hanged-vajda-portrait-v7-locked',
+        lockedAt: '2026-12-14',
+        maklaRewardCoins: 10,
+        lollipopCost: 5,
+        hiddenPcBreakdownSurprise: true,
+        lauraEntryClearAndAlenaShiftedLeft: true,
+        tookiHangedOnCables: true,
+        copperCablesOppositeSide: true,
+        vajdaCustomPortraitEnabled: true,
+        gymWeightsStealFixed: true,
+        weightsStayInMijanRoom: true,
+        sydneyStaysInMapekRoom: true,
+        backupSaved: true,
+        lockedConfirmed: true
       });
       Object.freeze(T);
       Object.freeze(PIPE_TYPES);
       Object.freeze(AudioSys);
       Object.freeze(SOLID_TILES);
-      Object.freeze(OLKO_QUIZ_QUESTIONS);
       mapGrid.forEach((row) => Object.freeze(row));
       Object.freeze(mapGrid);
-      Object.freeze(LOCKED_BUILD_SUCANY_BETA);
+      Object.freeze(LOCKED_BUILD_TOOKI_VAJDA);
 
       openDialog({
         portraitKey: 'grinder',
